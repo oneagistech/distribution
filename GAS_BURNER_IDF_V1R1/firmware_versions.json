@@ -6,7 +6,7 @@
       "version": "2.4.16",
       "bin": "GAS_BURNER_IDF_V1R1_v2.4.16.bin",
       "url": "https://raw.githubusercontent.com/oneagistech/distribution/main/GAS_BURNER_IDF_V1R1/GAS_BURNER_IDF_V1R1_v2.4.16.bin",
-      "sha256": "24a855882a4329f05a78c600336cd38494a477d4946e5e5a8e74805185ddf2b8",
+      "sha256": "24A855882A4329F05A78C600336CD38494A477D4946E5E5A8E74805185DDF2B8",
       "notes": "OTA version lister fixed: onclick trigger, details card shows notes + SHA-256, no overflow."
     },
     {
