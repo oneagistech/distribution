@@ -40,6 +40,13 @@ full runbook.
 
 ## Versions
 
-Versions are published automatically by the source repository's
-`publish-distribution` workflow when a `SOFTM_STORE-vX.Y.Z` tag is pushed. The
-first published version will appear here with its manifest after that tag run.
+Versions are published by the source repository's `publish-distribution`
+workflow when a `SOFTM_STORE-vX.Y.Z` tag is pushed (that automation needs the
+`DISTRIBUTION_TOKEN` secret in the source repo).
+
+| Version | Source commit | Release | SHA-256 |
+| --- | --- | --- | --- |
+| 0.18.3 | `8c38c59` | `SOFTM_STORE-v0.18.3` | `42c5e96cad62b62be95c85decb685d1dde129efe0f629ff78733f4651b97453f` |
+
+0.18.3 was published manually with the authenticated `gh` CLI; its manifest and
+release asset were both checked against the digest above.
