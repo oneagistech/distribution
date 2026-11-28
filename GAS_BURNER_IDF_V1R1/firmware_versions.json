@@ -1,0 +1,13 @@
+﻿{
+  "project": "GAS_BURNER_IDF_V1R1",
+  "latest": "2.4.14",
+  "versions": [
+    {
+      "version": "2.4.14",
+      "bin": "GAS_BURNER_IDF_V1R1_v2.4.14.bin",
+      "url": "https://raw.githubusercontent.com/oneagistech/distribution/main/GAS_BURNER_IDF_V1R1/GAS_BURNER_IDF_V1R1_v2.4.14.bin",
+      "sha256": "03c54b8ff3a20279519794e4eec55315164eb041696111e1925584bd2038353e",
+      "notes": "Pinned full-bleed page toolbar; menu before header; uniform header height; horizontal animated rule chain; no gap between app bar and button panel."
+    }
+  ]
+}
