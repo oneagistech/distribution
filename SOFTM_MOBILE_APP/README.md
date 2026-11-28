@@ -31,3 +31,4 @@ sha256sum ./downloads/SOFTM-<version>.apk   # compare with manifest.json
 | Version | Source commit | Release | SHA-256 |
 | --- | --- | --- | --- |
 | 1.39.1+43 | 95f6ca2 | SOFTM_MOBILE_APP-v1.39.1+43 | 9c6a1571c4287352b7e8a527d00a779f2aea771be2dbf0cadda44e91af781c60 |
+| 1.40.0+44 | 46bc64e | SOFTM_MOBILE_APP-v1.40.0+44 | af7b441ddb0cdd25f84d82bba2b14d0b46cd94d3651ed89bb95ae69757373120 |
