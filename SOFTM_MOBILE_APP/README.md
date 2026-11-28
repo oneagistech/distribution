@@ -1,39 +1,33 @@
-# SOFTM_MOBILE_APP — distribution
+﻿# SOFTM_MOBILE_APP — distribution
 
-Signed Android release packages for the SOFTM mobile application. Source code
-stays in the private `oneagistech/SOFTM_MOBILE_APP` repository; this folder holds
-**app packages only — no source and no secrets**.
+Production-build packages for the SOFTM_MOBILE_APP application. Source code
+stays in the private oneagistech/SOFTM_MOBILE_APP repository; this folder
+holds **no source and no secrets**.
 
 ## Layout
 
-```
+`
 SOFTM_MOBILE_APP/
-├── README.md                       this file
-└── SOFTM-<version>+<build>.apk      one signed APK per release
-```
+  README.md           this file
+  version.json        latest manifest (consumed by the app's update checker)
+  <version>/          one folder per published version
+    manifest.json     project, version, commit, SHA-256, package contents
+    README.md         quick start for that version
+`
 
-The APK binary is committed here (unlike the large web-app packages, which are
-GitHub Release assets). Apps built for other projects in this repository use
-their own top-level folders.
+The APK is a GitHub Release asset tagged SOFTM_MOBILE_APP-v<version> (kept
+out of git because it is large).
 
 ## Download and verify
 
-```bash
-gh release download --repo oneagistech/distribution   # optional: tagged releases
-curl -O https://raw.githubusercontent.com/oneagistech/distribution/main/SOFTM_MOBILE_APP/SOFTM-1.39.1+43.apk
-sha256sum SOFTM-1.39.1+43.apk
-# expected: 9c6a1571c4287352b7e8a527d00a779f2aea771be2dbf0cadda44e91af781c60
-```
-
-Install the APK on Android; it is signed with the Agis Technologies release
-key, the official SOFTM identity (Play Protect trusts this signature).
+`
+gh release download SOFTM_MOBILE_APP-v<version> --repo oneagistech/distribution \
+  --pattern 'SOFTM-<version>.apk' --dir ./downloads
+sha256sum ./downloads/SOFTM-<version>.apk   # compare with manifest.json
+`
 
 ## Versions
 
-| Version | Build | File | SHA-256 | Signed by |
-| --- | --- | --- | --- | --- |
-| 1.39.1 | 43 | `SOFTM-1.39.1+43.apk` | `9c6a1571c4287352b7e8a527d00a779f2aea771be2dbf0cadda44e91af781c60` | Agis Technologies (`CN=Agis Technologies, O=Agis Technologies, C=IN`) |
-
-A new version is published only after: `version:` bump → signed release build →
-local archive in `releases/` → copy into this folder → table update here →
-commit + push.
+| Version | Source commit | Release | SHA-256 |
+| --- | --- | --- | --- |
+| 1.39.1+43 | 95f6ca2 | SOFTM_MOBILE_APP-v1.39.1+43 | 9c6a1571c4287352b7e8a527d00a779f2aea771be2dbf0cadda44e91af781c60 |

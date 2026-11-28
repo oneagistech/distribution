@@ -1,0 +1,41 @@
+{
+  "project": "SOFTM_MOBILE_APP",
+  "repository": "https://github.com/oneagistech/distribution",
+  "folder": "SOFTM_MOBILE_APP",
+  "description": "Version catalogue for the SOFTM Android app. The app reads this file to list every published build, its changelog/features and the signed APK, so the user can update or switch to any version.",
+  "updatedAt": "2026-11-29T00:00:00Z",
+  "releases": [
+    {
+      "version": "1.39.1",
+      "buildNumber": 43,
+      "fileName": "SOFTM-1.39.1+43.apk",
+      "apkUrl": "https://raw.githubusercontent.com/oneagistech/distribution/main/SOFTM_MOBILE_APP/SOFTM-1.39.1+43.apk",
+      "sha256": "9c6a1571c4287352b7e8a527d00a779f2aea771be2dbf0cadda44e91af781c60",
+      "mandatory": false,
+      "publishedAt": "2026-11-28T00:00:00Z",
+      "notes": "Agis Technologies signed release. Shared distribution repo + responsive admin panel + backend sync.",
+      "features": [
+        "Agis Technologies release signing (Play Protect compatible)",
+        "Versioned release archive and shared distribution repository",
+        "Responsive management panel with a mobile drawer",
+        "One shared backend client: phone and admin panel stay in sync",
+        "LAN gateway discovery fallback on Android"
+      ],
+      "changelog": {
+        "Added": [
+          "Agis Technologies PKCS12 release signing (alias softm).",
+          "Versioned release archive and project folder in the shared distribution repo.",
+          "Responsive management panel with a phone top bar and overlay drawer."
+        ],
+        "Changed": [
+          "Ticket, CRM, task and device writes mirror to the backend.",
+          "Login accepts any backend user, not only the offline admin account."
+        ],
+        "Fixed": [
+          "Gateway discovery on Android via a bounded LAN-subnet scan.",
+          "No microphone permission prompt at app launch."
+        ]
+      }
+    }
+  ]
+}

@@ -1,22 +1,26 @@
-# distribution
+﻿# distribution
 
-App packages only. No source code.
+Distribution-only repository. **No source code, no secrets.**
 
-Each project gets its own folder named after the project. Drop the built app
-package (APK / AAB / IPA) or firmware release (flash zip) into that folder and
-commit. For large web-app packages, a project folder may instead hold version
-folders with a manifest, while the binary is attached to a GitHub Release tagged
-`<PROJECT>-v<version>` (keeps git history small).
+Each project gets its own folder named after the project. Large packages are
+published as GitHub Release assets (kept out of git); each version folder
+holds a manifest.json + README.md.
 
-Current projects:
-- SOFTM_MOBILE_APP/  (softm 1.39.1+43)  -> SOFTM-1.39.1+43.apk
-- GAS_BURNER_IDF_V1R1/  (firmware 2.4.14)  -> GAS_BURNER_IDF_V1R1_v2.4.14.zip
-- SOFTM_STORE/  (production web build)  -> version folders + `SOFTM_STORE-v*` Releases
+## Projects
 
-## Rules
+- SOFTM_MOBILE_APP/  (softm 1.39.1+43)  -> SOFTM_MOBILE_APP-v1.39.1+43 release
+- SOFTM_STORE/       (0.18.3, 0.18.4)    -> SOFTM_STORE-v* releases
+- GAS_BURNER_IDF_V1R1/  (firmware 2.4.14)  -> GAS_BURNER_IDF_V1R1_v2.4.14.zip (in git, small)
 
-1. Top-level entries are **project names only**; no shared files, no source.
-2. Packages are compiled output: no TypeScript source, no `.git`, no real
-   `.env` values, no tokens or credentials.
-3. Verify a download against the `sha256` recorded in its manifest when one is
-   provided.
+## Convention
+
+`
+<PROJECT>/
+  README.md
+  version.json        (latest manifest consumed by the app's update checker, if applicable)
+  <version>/
+    manifest.json
+    README.md
+`
+
+Packages are downloaded via gh release download <tag> --repo oneagistech/distribution.
