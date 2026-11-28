@@ -1,7 +1,14 @@
 ﻿{
   "project": "GAS_BURNER_IDF_V1R1",
-  "latest": "2.4.14",
+  "latest": "2.4.15",
   "versions": [
+    {
+      "version": "2.4.15",
+      "bin": "GAS_BURNER_IDF_V1R1_v2.4.15.bin",
+      "url": "https://raw.githubusercontent.com/oneagistech/distribution/main/GAS_BURNER_IDF_V1R1/GAS_BURNER_IDF_V1R1_v2.4.15.bin",
+      "sha256": "50a6d986c117e1f1d6e3a6274254be5adeccbbd4633f29ee85a3068f1e026d17",
+      "notes": "OTA version switching from Settings; distribution repo pre-defined as default OTA URL."
+    },
     {
       "version": "2.4.14",
       "bin": "GAS_BURNER_IDF_V1R1_v2.4.14.bin",
