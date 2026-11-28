@@ -1,9 +1,9 @@
 ﻿{
-  "version": "1.40.0",
-  "buildNumber": 44,
-  "apkUrl": "https://github.com/oneagistech/distribution/releases/download/SOFTM_MOBILE_APP-v1.40.0%2B44/SOFTM-1.40.0%2B44.apk",
-  "sha256": "af7b441ddb0cdd25f84d82bba2b14d0b46cd94d3651ed89bb95ae69757373120",
-  "notes": "SOFTM mobile app 1.40.0+44 — distribution-driven updates and version switching",
+  "version": "1.40.1",
+  "buildNumber": 45,
+  "apkUrl": "https://github.com/oneagistech/distribution/releases/download/SOFTM_MOBILE_APP-v1.40.1%2B45/SOFTM-1.40.1%2B45.apk",
+  "sha256": "39ed0534ad69e05884a82207bd3520ec011007a5e68a2b1e406bdf3287ce51de",
+  "notes": "SOFTM mobile app 1.40.1+45 — newest-first version history",
   "mandatory": false,
-  "publishedAt": "2026-11-29T01:30:00Z"
+  "publishedAt": "2026-11-29T02:00:00Z"
 }
