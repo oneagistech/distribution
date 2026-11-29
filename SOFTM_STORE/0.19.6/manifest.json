@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "project": "SOFTM_STORE",
   "version": "0.19.6",
-  "commit": "4f2ab63b248de194ba349c1991d2f759ff51725e",
-  "builtAt": "2026-11-29T22:34:27.996Z",
+  "commit": "68d35a4b38c1aa290fde41e2396e9b5f3e7aba1d",
+  "builtAt": "2026-11-29T22:42:29.032Z",
   "sourceIncluded": false,
   "secretsIncluded": false,
   "package": {
     "file": "SOFTM_STORE-0.19.6.tar.gz",
     "format": "tar.gz",
-    "bytes": 287213869,
-    "sha256": "65cffa237024b35a13893ddcc27f7284fa135560b4b69fe95fc109647650f803"
+    "bytes": 287207146,
+    "sha256": "2c5ca15acfd4253b19359c9a23e32e87b0136ffe46751c1558efbe725ea9bf13"
   },
   "contents": {
     "storefront": "compiled Next.js standalone server + static + public catalogue assets",

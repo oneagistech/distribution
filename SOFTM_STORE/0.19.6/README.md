@@ -2,8 +2,8 @@
 
 - Project: `SOFTM_STORE` (the top-level folder name in the distribution repo)
 - Version: `0.19.6`
-- Commit: `4f2ab63b248de194ba349c1991d2f759ff51725e`
-- Archive: `SOFTM_STORE-0.19.6.tar.gz` (SHA-256 `65cffa237024b35a13893ddcc27f7284fa135560b4b69fe95fc109647650f803`)
+- Commit: `68d35a4b38c1aa290fde41e2396e9b5f3e7aba1d`
+- Archive: `SOFTM_STORE-0.19.6.tar.gz` (SHA-256 `2c5ca15acfd4253b19359c9a23e32e87b0136ffe46751c1558efbe725ea9bf13`)
 
 This package contains COMPILED output only: no TypeScript source, no `.git`, no real `.env` and no credentials. Runtime configuration is injected as environment variables (see `.env.deploy.example` and `DEPLOYMENT.md` inside the archive).
 
