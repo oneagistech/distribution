@@ -1,8 +1,14 @@
 ﻿{
   "project": "GAS_BURNER_IDF_V1R1",
-  "latest": "2.4.16",
+  "latest": "2.4.17",
   "versions": [
     {
+      "version": "2.4.17",
+      "bin": "GAS_BURNER_IDF_V1R1_v2.4.17.bin",
+      "url": "https://raw.githubusercontent.com/oneagistech/distribution/main/GAS_BURNER_IDF_V1R1/GAS_BURNER_IDF_V1R1_v2.4.17.bin",
+      "sha256": "88abd3899ce4e01eca363671beda36a4a0dc6fcb9e76397cfc96f7f9dd84e1e3",
+      "notes": "All mojibake (junk characters) removed from the web UI."
+    },    {
       "version": "2.4.16",
       "bin": "GAS_BURNER_IDF_V1R1_v2.4.16.bin",
       "url": "https://raw.githubusercontent.com/oneagistech/distribution/main/GAS_BURNER_IDF_V1R1/GAS_BURNER_IDF_V1R1_v2.4.16.bin",
