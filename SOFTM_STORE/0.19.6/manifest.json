@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "project": "SOFTM_STORE",
+  "version": "0.19.6",
+  "commit": "4f2ab63b248de194ba349c1991d2f759ff51725e",
+  "builtAt": "2026-11-29T22:34:27.996Z",
+  "sourceIncluded": false,
+  "secretsIncluded": false,
+  "package": {
+    "file": "SOFTM_STORE-0.19.6.tar.gz",
+    "format": "tar.gz",
+    "bytes": 287213869,
+    "sha256": "65cffa237024b35a13893ddcc27f7284fa135560b4b69fe95fc109647650f803"
+  },
+  "contents": {
+    "storefront": "compiled Next.js standalone server + static + public catalogue assets",
+    "api": "compiled NestJS dist + prisma schema/seed + runtime node_modules",
+    "packages": "compiled @softm/* dist used by the API at runtime",
+    "deployment": "Dockerfiles, docker-compose.yml and the placeholder-only env template"
+  },
+  "run": {
+    "storefront": "cd storefront && PORT=3000 node apps/storefront/server.js",
+    "api": "cd api && node dist/main.js"
+  }
+}
