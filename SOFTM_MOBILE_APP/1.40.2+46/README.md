@@ -3,8 +3,8 @@
 Signed Android package for SOFTM 1.40.2 (build 46).
 
 - Download: https://github.com/oneagistech/distribution/releases/download/SOFTM_MOBILE_APP-v1.40.2%2B46/SOFTM-1.40.2%2B46.apk
-- SHA-256: `44a844ad34223d371db32aa7598cd56506d31dc49c5b518e7d3a2d3ebbd37297`
-- Source commit: `446cbca`
+- SHA-256: `b67e5d9951f7a3f59f1e641b6256ce73186ecaf98a556c5dc4d4e467c00ca90b`
+- Source commit: `c7653e2`
 
 This build fixes double-encoded UI text and adds direct version sharing:
 a `softm://install` link opens a chooser where the recipient decides between
