@@ -2,7 +2,7 @@
   "version": "1.40.2",
   "buildNumber": 46,
   "apkUrl": "https://github.com/oneagistech/distribution/releases/download/SOFTM_MOBILE_APP-v1.40.2%2B46/SOFTM-1.40.2%2B46.apk",
-  "sha256": "9787a57f3c52d66d598a92a4174b3046ef94d07a1648c06d89da500c5a2b53fe",
+  "sha256": "9fcb92b897535cb273c7a224d756424a7c6d471cd706a53f9e1e725d72cc7a77",
   "notes": "SOFTM mobile app 1.40.2+46 — clean UI text and direct version sharing",
   "mandatory": false,
   "publishedAt": "2026-11-29T03:00:00Z"

@@ -1,9 +1,17 @@
 ﻿{
   "project": "GAS_BURNER_IDF_V1R1",
   "appName": "GAS BURNER",
-  "latest": "2.4.18",
+  "latest": "2.4.19",
   "versions": [
     {
+      "version": "2.4.19",
+      "appName": "GAS BURNER",
+      "bin": "GAS_BURNER_IDF_V1R1_v2.4.19.bin",
+      "url": "https://raw.githubusercontent.com/oneagistech/distribution/main/GAS_BURNER_IDF_V1R1/GAS_BURNER_IDF_V1R1_v2.4.19.bin",
+      "sha256": "5A06C75498EB2E37981B3C3DF3C7D110654C668F2D47D69AF9A59857743FA935",
+      "publishedAt": "2026-11-29T18:00:00Z",
+      "notes": "Notify + sound on firmware availability (fwVerLoad checks newer version)."
+    },    {
       "version": "2.4.18",
       "appName": "GAS BURNER",
       "bin": "GAS_BURNER_IDF_V1R1_v2.4.18.bin",
