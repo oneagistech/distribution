@@ -1,8 +1,17 @@
 ﻿{
   "project": "GAS_BURNER_IDF_V1R1",
   "appName": "GAS BURNER",
-  "latest": "2.4.22",
+  "latest": "2.4.23",
   "versions": [
+    {
+      "version": "2.4.23",
+      "appName": "GAS BURNER",
+      "bin": "GAS_BURNER_IDF_V1R1_v2.4.23.bin",
+      "url": "https://raw.githubusercontent.com/oneagistech/distribution/main/GAS_BURNER_IDF_V1R1/GAS_BURNER_IDF_V1R1_v2.4.23.bin",
+      "sha256": "AF2969EEB57576138A0B99597C8D4397770DFA9DB83477EA40FEE33EEA80579E",
+      "publishedAt": "2026-11-29T15:38:06Z",
+      "notes": "Every section of the All-in-One panel is now resizable on its own, like an individual card: a corner grip per section sets its height and snaps it to full width, a double-click resets that one section, and every size is remembered per section (Reset section sizes in the Resize menu)."
+    },
     {
       "version": "2.4.22",
       "appName": "GAS BURNER",
