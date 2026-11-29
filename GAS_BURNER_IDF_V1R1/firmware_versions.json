@@ -8,18 +8,11 @@
       "appName": "GAS BURNER",
       "bin": "GAS_BURNER_IDF_V1R1_v2.4.18.bin",
       "url": "https://raw.githubusercontent.com/oneagistech/distribution/main/GAS_BURNER_IDF_V1R1/GAS_BURNER_IDF_V1R1_v2.4.18.bin",
-      "sha256": "6B4A18715C5C8831C0B2858B859A4E09E932297CBBA8A748F11B9FFEAB13F9D4",
+      "sha256": "6b4a18715c5c8831c0b2858b859a4e09e932297cbba8a748f11b9ffeab13f9d4",
       "publishedAt": "2026-11-29T16:00:00Z",
       "notes": "Full OTA e2e: tabbed sources (listing/custom URL/local file/config), version picker with details, rollback."
-    },    {
-      "version": "2.4.18",
-      "appName": "GAS BURNER",
-      "bin": "GAS_BURNER_IDF_V1R1_v2.4.18.bin",
-      "url": "https://raw.githubusercontent.com/oneagistech/distribution/main/GAS_BURNER_IDF_V1R1/GAS_BURNER_IDF_V1R1_v2.4.18.bin",
-      "sha256": "3C32EF82E350C8263D193CE5CC18D8D4BA0B949499942FD2B1834A720D023246",
-      "publishedAt": "2026-11-29T14:00:00Z",
-      "notes": "OTA version picker now shows app name + version + release date/time in a colourful dropdown with details card."
-    },    {
+    },
+    {
       "version": "2.4.17",
       "appName": "GAS BURNER",
       "bin": "GAS_BURNER_IDF_V1R1_v2.4.17.bin",
