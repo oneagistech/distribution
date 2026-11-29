@@ -1,9 +1,17 @@
 ﻿{
   "project": "GAS_BURNER_IDF_V1R1",
   "appName": "GAS BURNER",
-  "latest": "2.4.20",
+  "latest": "2.4.21",
   "versions": [
     {
+      "version": "2.4.21",
+      "appName": "GAS BURNER",
+      "bin": "GAS_BURNER_IDF_V1R1_v2.4.21.bin",
+      "url": "https://raw.githubusercontent.com/oneagistech/distribution/main/GAS_BURNER_IDF_V1R1/GAS_BURNER_IDF_V1R1_v2.4.21.bin",
+      "sha256": "6EE9B3CD3B18488979B3048DB3E902A19986C03F97101569DF6526C4FAF2749A",
+      "publishedAt": "2026-11-29T22:00:00Z",
+      "notes": "All mojibake (junk chars) removed from web UI; header+menu on Terminal/Logs; capabilities panel with copy buttons; no scroller/overflow."
+    },    {
       "version": "2.4.20",
       "appName": "GAS BURNER",
       "bin": "GAS_BURNER_IDF_V1R1_v2.4.20.bin",
