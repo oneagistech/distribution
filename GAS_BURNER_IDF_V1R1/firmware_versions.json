@@ -1,8 +1,17 @@
 ﻿{
   "project": "GAS_BURNER_IDF_V1R1",
   "appName": "GAS BURNER",
-  "latest": "2.4.21",
+  "latest": "2.4.22",
   "versions": [
+    {
+      "version": "2.4.22",
+      "appName": "GAS BURNER",
+      "bin": "GAS_BURNER_IDF_V1R1_v2.4.22.bin",
+      "url": "https://raw.githubusercontent.com/oneagistech/distribution/main/GAS_BURNER_IDF_V1R1/GAS_BURNER_IDF_V1R1_v2.4.22.bin",
+      "sha256": "802A7C324685327B2C98EC677F91E05578B9DB8D17CADFAA565F8B2D525FD639",
+      "publishedAt": "2026-11-29T11:44:23Z",
+      "notes": "All-in-One panel rebuilt: one coloured section per card (19), every fact in one aligned row (icon | label + description | live value | buttons), three views (Compact/Detailed/Grid) and a resize grip (width+height, presets, remembered)."
+    },
     {
       "version": "2.4.21",
       "appName": "GAS BURNER",
@@ -11,15 +20,8 @@
       "sha256": "4B83A322AC99B0B8B546B0762A81072649C05A7DF65E9A892BE307434D919151",
       "publishedAt": "2026-11-29T23:00:00Z",
       "notes": "All junk chars fixed; header+menu on Terminal/Logs; capabilities panel with copy buttons; no scroller/overflow."
-    },    {
-      "version": "2.4.21",
-      "appName": "GAS BURNER",
-      "bin": "GAS_BURNER_IDF_V1R1_v2.4.21.bin",
-      "url": "https://raw.githubusercontent.com/oneagistech/distribution/main/GAS_BURNER_IDF_V1R1/GAS_BURNER_IDF_V1R1_v2.4.21.bin",
-      "sha256": "6EE9B3CD3B18488979B3048DB3E902A19986C03F97101569DF6526C4FAF2749A",
-      "publishedAt": "2026-11-29T22:00:00Z",
-      "notes": "All mojibake (junk chars) removed from web UI; header+menu on Terminal/Logs; capabilities panel with copy buttons; no scroller/overflow."
-    },    {
+    },
+    {
       "version": "2.4.20",
       "appName": "GAS BURNER",
       "bin": "GAS_BURNER_IDF_V1R1_v2.4.20.bin",
@@ -27,7 +29,8 @@
       "sha256": "DE1D11B1C4A68CFB4A9F98C9A0EF0DA819B7193A51BAEBAD71E6A7A77FC832EE",
       "publishedAt": "2026-11-29T20:00:00Z",
       "notes": "Auto-check full scheduler: daily/weekdays/weekly/monthly/yearly/interval, weekday+time selectable, default monthly day-1 00:00."
-    },    {
+    },
+    {
       "version": "2.4.19",
       "appName": "GAS BURNER",
       "bin": "GAS_BURNER_IDF_V1R1_v2.4.19.bin",
@@ -35,7 +38,8 @@
       "sha256": "5A06C75498EB2E37981B3C3DF3C7D110654C668F2D47D69AF9A59857743FA935",
       "publishedAt": "2026-11-29T18:00:00Z",
       "notes": "Notify + sound on firmware availability (fwVerLoad checks newer version)."
-    },    {
+    },
+    {
       "version": "2.4.18",
       "appName": "GAS BURNER",
       "bin": "GAS_BURNER_IDF_V1R1_v2.4.18.bin",
