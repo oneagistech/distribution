@@ -1,9 +1,17 @@
 ﻿{
   "project": "GAS_BURNER_IDF_V1R1",
   "appName": "GAS BURNER",
-  "latest": "2.4.19",
+  "latest": "2.4.20",
   "versions": [
     {
+      "version": "2.4.20",
+      "appName": "GAS BURNER",
+      "bin": "GAS_BURNER_IDF_V1R1_v2.4.20.bin",
+      "url": "https://raw.githubusercontent.com/oneagistech/distribution/main/GAS_BURNER_IDF_V1R1/GAS_BURNER_IDF_V1R1_v2.4.20.bin",
+      "sha256": "9C9E0B043EB1919D4F41282BC769DDC8645327F06A6173A067EB5FF9A0B8F2F1",
+      "publishedAt": "2026-11-29T20:00:00Z",
+      "notes": "Auto-check full scheduler: daily/weekdays/weekly/monthly/yearly/interval, weekday+time selectable, default monthly day-1 00:00."
+    },    {
       "version": "2.4.19",
       "appName": "GAS BURNER",
       "bin": "GAS_BURNER_IDF_V1R1_v2.4.19.bin",
