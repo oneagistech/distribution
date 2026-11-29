@@ -1,32 +1,42 @@
 ﻿{
   "project": "GAS_BURNER_IDF_V1R1",
+  "appName": "GAS BURNER",
   "latest": "2.4.17",
   "versions": [
     {
       "version": "2.4.17",
+      "appName": "GAS BURNER",
       "bin": "GAS_BURNER_IDF_V1R1_v2.4.17.bin",
       "url": "https://raw.githubusercontent.com/oneagistech/distribution/main/GAS_BURNER_IDF_V1R1/GAS_BURNER_IDF_V1R1_v2.4.17.bin",
       "sha256": "88abd3899ce4e01eca363671beda36a4a0dc6fcb9e76397cfc96f7f9dd84e1e3",
+      "publishedAt": "2026-11-29T12:00:00Z",
       "notes": "All mojibake (junk characters) removed from the web UI."
-    },    {
+    },
+    {
       "version": "2.4.16",
+      "appName": "GAS BURNER",
       "bin": "GAS_BURNER_IDF_V1R1_v2.4.16.bin",
       "url": "https://raw.githubusercontent.com/oneagistech/distribution/main/GAS_BURNER_IDF_V1R1/GAS_BURNER_IDF_V1R1_v2.4.16.bin",
-      "sha256": "C5F1904E9E5A77CC62D990B0D75B5AD5139839F9AF6A77693BA6315FE69D1140",
+      "sha256": "c5f1904e9e5a77cc62d990b0d75b5ad5139839f9af6a77693ba6315fe69d1140",
+      "publishedAt": "2026-11-29T10:00:00Z",
       "notes": "OTA version lister fixed: onclick trigger, details card shows notes + SHA-256, no overflow."
     },
     {
       "version": "2.4.15",
+      "appName": "GAS BURNER",
       "bin": "GAS_BURNER_IDF_V1R1_v2.4.15.bin",
       "url": "https://raw.githubusercontent.com/oneagistech/distribution/main/GAS_BURNER_IDF_V1R1/GAS_BURNER_IDF_V1R1_v2.4.15.bin",
       "sha256": "50a6d986c117e1f1d6e3a6274254be5adeccbbd4633f29ee85a3068f1e026d17",
+      "publishedAt": "2026-11-29T08:00:00Z",
       "notes": "OTA version switching from Settings; distribution repo pre-defined as default OTA URL."
     },
     {
       "version": "2.4.14",
+      "appName": "GAS BURNER",
       "bin": "GAS_BURNER_IDF_V1R1_v2.4.14.bin",
       "url": "https://raw.githubusercontent.com/oneagistech/distribution/main/GAS_BURNER_IDF_V1R1/GAS_BURNER_IDF_V1R1_v2.4.14.bin",
       "sha256": "03c54b8ff3a20279519794e4eec55315164eb041696111e1925584bd2038353e",
+      "publishedAt": "2026-11-28T12:00:00Z",
       "notes": "Pinned full-bleed page toolbar; menu before header; uniform header height; horizontal animated rule chain; no gap between app bar and button panel."
     }
   ]
