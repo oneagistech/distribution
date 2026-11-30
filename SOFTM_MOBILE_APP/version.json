@@ -1,9 +1,9 @@
 {
-  "version": "1.40.4",
-  "buildNumber": 48,
-  "apkUrl": "https://github.com/oneagistech/distribution/releases/download/SOFTM_MOBILE_APP-v1.40.4%2B48/SOFTM-1.40.4+48.apk",
-  "sha256": "fb612f4f222eba8338e8346002faceaf961aa96c8a9789d32d704cb8cc66cac3",
-  "notes": "Rule alerts are off by default with two independent switches: when a device rule fires on the hardware (burner event/rule), Settings > Notifications > RULE ALERTS lets you enable the notification and the sound separately. The app now routes the burner-dialect event/<kind> MQTT plane into the Activity feed, so rule-fire events are visible and alertable. Also includes the 1.40.3 rules fix (303 auth-challenge handling, MQTT rules fallback, literal operators).",
+  "version": "1.40.5",
+  "buildNumber": 49,
+  "apkUrl": "https://github.com/oneagistech/distribution/releases/download/SOFTM_MOBILE_APP-v1.40.5%2B49/SOFTM-1.40.5+49.apk",
+  "sha256": "7f476597a689c37d0ae906aea6a9c8603fbb871d0dc894da03634a5189daea0d",
+  "notes": "All notification and tone options now live in ONE shared panel used by both Settings and Config Manager > App settings (master, beep, sound, vibration, alert tone, six event switches, rule-alert triple, test buttons). Fixed continuous rule-alert tone/vibration: the Android notification is always silent, the app tone plays only when Rule fired - sound AND global sound are on, and vibration only when Rule fired - vibration is on. Flapping rules coalesce to at most one alert per 30 s per device while every fire is still logged in the Activity feed.",
   "mandatory": false,
-  "publishedAt": "2026-11-30T12:30:00Z"
+  "publishedAt": "2026-11-30T20:33:53Z"
 }
