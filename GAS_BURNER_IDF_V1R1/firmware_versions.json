@@ -1,8 +1,17 @@
 ﻿{
   "project": "GAS_BURNER_IDF_V1R1",
   "appName": "GAS BURNER",
-  "latest": "2.4.24",
+  "latest": "2.4.25",
   "versions": [
+    {
+      "version": "2.4.25",
+      "appName": "GAS BURNER",
+      "bin": "GAS_BURNER_IDF_V1R1_v2.4.25.bin",
+      "url": "https://raw.githubusercontent.com/oneagistech/distribution/main/GAS_BURNER_IDF_V1R1/GAS_BURNER_IDF_V1R1_v2.4.25.bin",
+      "sha256": "E3B40F123F2C6EE174F01908698E927CB288D6476D3040502D6D5B43619E650A",
+      "publishedAt": "2026-11-30T14:07:33Z",
+      "notes": "The All-in-One panel scrolls again - with the mouse wheel and with a finger - from anywhere on it (over a row, over a section header, over the little grip box, over the panel title bar); the panel still sizes itself to the screen, so nothing has to be dragged, sized or pinned. Every rule now describes its own value: the best-practice rules are re-written with the value they carry now (change 60 to 90 and the sentence says 90), a rule of the operator's own is described by its own source, comparison, value and action, the operator's own words are kept as a note, and the refreshed text is written back to the device so the page, the app and the API agree. The rule list keeps its serial numbers - editing a rule no longer moves it to the bottom. Same endpoints, same field names, same commands and MQTT topics, /status still has 68 top-level keys."
+    },
     {
       "version": "2.4.24",
       "appName": "GAS BURNER",
