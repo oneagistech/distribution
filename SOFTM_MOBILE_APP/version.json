@@ -1,10 +1,9 @@
 {
-  "version": "1.40.2",
-  "buildNumber": 46,
-  "apkUrl": "https://github.com/oneagistech/distribution/releases/download/SOFTM_MOBILE_APP-v1.40.2%2B46/SOFTM-1.40.2%2B46.apk",
-  "sha256": "6c6fef7cf47fd721e2ff165383f04fdc9ee82179bb15a1d2a3a013e3055165eb",
-  "notes": "SOFTM mobile app 1.40.2+46 — clean UI text and direct version sharing",
+  "version": "1.40.3",
+  "buildNumber": 47,
+  "apkUrl": "https://github.com/oneagistech/distribution/releases/download/SOFTM_MOBILE_APP-v1.40.3%2B47/SOFTM-1.40.3+47.apk",
+  "sha256": "e32c79c53041f2628400e6d4ffbcec9e1858d36d21c1b56ecf26e08acdc0bc63",
+  "notes": "The location you type in yourself, saved on the burner (firmware 2.4.24): the device detail Location card shows the manual location the device publishes (location.manual) beside the internet fix, and writes it back with the new POST /setLocation - a field left empty is not sent, and a refusal shows the device's own message.",
   "mandatory": false,
-  "publishedAt": "2026-11-29T03:00:00Z"
+  "publishedAt": "2026-11-30T08:00:43Z"
 }
-
