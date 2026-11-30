@@ -1,8 +1,17 @@
 ﻿{
   "project": "GAS_BURNER_IDF_V1R1",
   "appName": "GAS BURNER",
-  "latest": "2.4.23",
+  "latest": "2.4.24",
   "versions": [
+    {
+      "version": "2.4.24",
+      "appName": "GAS BURNER",
+      "bin": "GAS_BURNER_IDF_V1R1_v2.4.24.bin",
+      "url": "https://raw.githubusercontent.com/oneagistech/distribution/main/GAS_BURNER_IDF_V1R1/GAS_BURNER_IDF_V1R1_v2.4.24.bin",
+      "sha256": "0001D3F099120FC5A9F907E1686D717ACE4C613B33AE09009E77764F5FFBC700",
+      "publishedAt": "2026-11-30T07:31:14Z",
+      "notes": "A Controls card with every operator switch in both layouts; every true ON/OFF control (burner START/STOP, auto heat, output, ignition, LED, timer START/STOP and PAUSE/RESUME) is a live slider synced to the polled status, with the action buttons right-aligned on the card edge; the All in One / Individual cards choice is one toggle slider in the Page view drawer (same place on every page); Grid tiles-per-row is Auto by default (picked from the panel width) with a 1-6 override, and the tiles read horizontally in four container tiers so nothing overflows; a new Device location card saves the operator location (name, longitude, latitude, altitude) with the new POST /setLocation and publishes it beside the internet fix; and the All-in-One panel sizes itself to the screen (auto height, auto section layout) so no manual adjustment is needed."
+    },
     {
       "version": "2.4.23",
       "appName": "GAS BURNER",
