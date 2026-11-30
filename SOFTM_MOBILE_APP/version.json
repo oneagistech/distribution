@@ -2,10 +2,11 @@
   "version": "1.40.3",
   "buildNumber": 47,
   "apkUrl": "https://github.com/oneagistech/distribution/releases/download/SOFTM_MOBILE_APP-v1.40.3%2B47/SOFTM-1.40.3+47.apk",
-  "sha256": "587d4af03b5cd25d83cd0d9972a388405ce6fc7291d2fdfcd991e1a4324c2828",
+  "sha256": "3fa3cd0562c7bd1bed378680c207fc1a9e5f7f5a121439a10133364d3c149b87",
   "notes": "Device rules fixed and working on the phone: the burner answers unauthenticated API calls with 303 redirects, which the app now treats as a login challenge (one login with the stored device credentials, retry with the supervisor cookie); rules reads/writes fall back to the device CLI over MQTT (rules list / add / del / on / off) when no HTTP login exists; new rules send literal operators (above -> ">"). Also: manual location saved on the burner via POST /setLocation.",
   "mandatory": false,
   "publishedAt": "2026-11-30T08:00:43Z"
 }
+
 
 
