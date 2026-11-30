@@ -1,4 +1,4 @@
-﻿# SOFTM_MOBILE_APP — distribution
+# SOFTM_MOBILE_APP � distribution
 
 Production-build packages for the SOFTM_MOBILE_APP application. Source code
 stays in the private oneagistech/SOFTM_MOBILE_APP repository; this folder
@@ -33,4 +33,5 @@ sha256sum ./downloads/SOFTM-<version>.apk   # compare with manifest.json
 | 1.39.1+43 | 95f6ca2 | SOFTM_MOBILE_APP-v1.39.1+43 | 9c6a1571c4287352b7e8a527d00a779f2aea771be2dbf0cadda44e91af781c60 |
 | 1.40.0+44 | 46bc64e | SOFTM_MOBILE_APP-v1.40.0+44 | af7b441ddb0cdd25f84d82bba2b14d0b46cd94d3651ed89bb95ae69757373120 |
 | 1.40.1+45 | ff35ec9 | SOFTM_MOBILE_APP-v1.40.1+45 | 39ed0534ad69e05884a82207bd3520ec011007a5e68a2b1e406bdf3287ce51de |
-| 1.40.2+46 | 546715c | SOFTM_MOBILE_APP-v1.40.2+46 | 9ef6fd10e467e9e4626cb14c01db9e6ed529eb585e9e0bc4974245f8507f2405 |
+| 1.40.2+46 | 0ba3e47 | SOFTM_MOBILE_APP-v1.40.2+46 | 6c6fef7cf47fd721e2ff165383f04fdc9ee82179bb15a1d2a3a013e3055165eb |
+

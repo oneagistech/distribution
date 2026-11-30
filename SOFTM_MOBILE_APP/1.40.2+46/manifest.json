@@ -3,15 +3,16 @@
   "project": "SOFTM_MOBILE_APP",
   "version": "1.40.2",
   "build": 46,
-  "commit": "546715c",
+  "commit": "0ba3e47",
   "builtAt": "2026-11-29T03:00:00Z",
   "sourceIncluded": false,
   "secretsIncluded": false,
   "package": {
     "file": "SOFTM-1.40.2+46.apk",
     "format": "apk",
-    "sha256": "9ef6fd10e467e9e4626cb14c01db9e6ed529eb585e9e0bc4974245f8507f2405"
+    "sha256": "6c6fef7cf47fd721e2ff165383f04fdc9ee82179bb15a1d2a3a013e3055165eb"
   },
   "release": "SOFTM_MOBILE_APP-v1.40.2+46",
   "downloadUrl": "https://github.com/oneagistech/distribution/releases/download/SOFTM_MOBILE_APP-v1.40.2%2B46/SOFTM-1.40.2%2B46.apk"
 }
+
