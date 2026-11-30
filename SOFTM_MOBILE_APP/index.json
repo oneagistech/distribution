@@ -1,14 +1,15 @@
 {
-  "project": "SOFTM_MOBILE_APP",
-  "repository": "https://github.com/oneagistech/distribution",
-  "description": "Authoritative list of published version folders. Add a version here when publishing its manifest.json and GitHub Release asset.",
-  "versions": [
-    "1.39.1+43",
-    "1.40.0+44",
-    "1.40.1+45",
-    "1.40.2+46",
-    "1.40.3+47",
-    "1.40.4+48",
-    "1.40.5+49"
-  ]
+    "project":  "SOFTM_MOBILE_APP",
+    "repository":  "https://github.com/oneagistech/distribution",
+    "description":  "Authoritative list of published version folders. Add a version here when publishing its manifest.json and GitHub Release asset.",
+    "versions":  [
+                     "1.39.1+43",
+                     "1.40.0+44",
+                     "1.40.1+45",
+                     "1.40.2+46",
+                     "1.40.3+47",
+                     "1.40.4+48",
+                     "1.40.5+49",
+                     "1.40.6+50"
+                 ]
 }

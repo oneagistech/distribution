@@ -1,9 +1,26 @@
 {
-  "version": "1.40.5",
-  "buildNumber": 49,
-  "apkUrl": "https://github.com/oneagistech/distribution/releases/download/SOFTM_MOBILE_APP-v1.40.5%2B49/SOFTM-1.40.5+49.apk",
-  "sha256": "7f476597a689c37d0ae906aea6a9c8603fbb871d0dc894da03634a5189daea0d",
-  "notes": "All notification and tone options now live in ONE shared panel used by both Settings and Config Manager > App settings (master, beep, sound, vibration, alert tone, six event switches, rule-alert triple, test buttons). Fixed continuous rule-alert tone/vibration: the Android notification is always silent, the app tone plays only when Rule fired - sound AND global sound are on, and vibration only when Rule fired - vibration is on. Flapping rules coalesce to at most one alert per 30 s per device while every fire is still logged in the Activity feed.",
-  "mandatory": false,
-  "publishedAt": "2026-11-30T20:33:53Z"
+    "version":  "1.40.6",
+    "buildNumber":  50,
+    "apkUrl":  "https://github.com/oneagistech/distribution/releases/download/SOFTM_MOBILE_APP-v1.40.6%2B50/SOFTM-1.40.6+50-arm64-v8a.apk",
+    "sha256":  "7a2d606a48745de08976305eabdb176dd7440c185a07bd5602f60f90daa29978",
+    "packages":  {
+                     "arm64-v8a":  {
+                                       "file":  "SOFTM-1.40.6+50-arm64-v8a.apk",
+                                       "sha256":  "7a2d606a48745de08976305eabdb176dd7440c185a07bd5602f60f90daa29978",
+                                       "url":  "https://github.com/oneagistech/distribution/releases/download/SOFTM_MOBILE_APP-v1.40.6%2B50/SOFTM-1.40.6+50-arm64-v8a.apk"
+                                   },
+                     "armeabi-v7a":  {
+                                         "file":  "SOFTM-1.40.6+50-armeabi-v7a.apk",
+                                         "sha256":  "73fc9df80d2cc942ffb31bb39e8bc1063487a14d72323f2addaeaac895a0ffb3",
+                                         "url":  "https://github.com/oneagistech/distribution/releases/download/SOFTM_MOBILE_APP-v1.40.6%2B50/SOFTM-1.40.6+50-armeabi-v7a.apk"
+                                     },
+                     "x86_64":  {
+                                    "file":  "SOFTM-1.40.6+50-x86_64.apk",
+                                    "sha256":  "a9973d06dc7976a4e1d1b48d1123c91dc0f43c763d0904655f4928296c8581fc",
+                                    "url":  "https://github.com/oneagistech/distribution/releases/download/SOFTM_MOBILE_APP-v1.40.6%2B50/SOFTM-1.40.6+50-x86_64.apk"
+                                }
+                 },
+    "notes":  "Per-ABI release packages: arm64 29.9 MB (was 87.7 MB universal), R8 shrinking, and a cold start cut from ~9 s to ~1.3 s.",
+    "mandatory":  false,
+    "publishedAt":  "2026-11-30T22:38:37Z"
 }

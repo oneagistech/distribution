@@ -1,0 +1,34 @@
+{
+    "schemaVersion":  2,
+    "project":  "SOFTM_MOBILE_APP",
+    "version":  "1.40.6",
+    "build":  50,
+    "commit":  "1c623ff",
+    "builtAt":  "2026-11-30T22:38:37Z",
+    "sourceIncluded":  false,
+    "secretsIncluded":  false,
+    "package":  {
+                    "file":  "SOFTM-1.40.6+50-arm64-v8a.apk",
+                    "format":  "apk",
+                    "sha256":  "7a2d606a48745de08976305eabdb176dd7440c185a07bd5602f60f90daa29978"
+                },
+    "packages":  {
+                     "arm64-v8a":  {
+                                       "file":  "SOFTM-1.40.6+50-arm64-v8a.apk",
+                                       "sha256":  "7a2d606a48745de08976305eabdb176dd7440c185a07bd5602f60f90daa29978",
+                                       "url":  "https://github.com/oneagistech/distribution/releases/download/SOFTM_MOBILE_APP-v1.40.6%2B50/SOFTM-1.40.6+50-arm64-v8a.apk"
+                                   },
+                     "armeabi-v7a":  {
+                                         "file":  "SOFTM-1.40.6+50-armeabi-v7a.apk",
+                                         "sha256":  "73fc9df80d2cc942ffb31bb39e8bc1063487a14d72323f2addaeaac895a0ffb3",
+                                         "url":  "https://github.com/oneagistech/distribution/releases/download/SOFTM_MOBILE_APP-v1.40.6%2B50/SOFTM-1.40.6+50-armeabi-v7a.apk"
+                                     },
+                     "x86_64":  {
+                                    "file":  "SOFTM-1.40.6+50-x86_64.apk",
+                                    "sha256":  "a9973d06dc7976a4e1d1b48d1123c91dc0f43c763d0904655f4928296c8581fc",
+                                    "url":  "https://github.com/oneagistech/distribution/releases/download/SOFTM_MOBILE_APP-v1.40.6%2B50/SOFTM-1.40.6+50-x86_64.apk"
+                                }
+                 },
+    "release":  "SOFTM_MOBILE_APP-v1.40.6+50",
+    "downloadUrl":  "https://github.com/oneagistech/distribution/releases/download/SOFTM_MOBILE_APP-v1.40.6%2B50/SOFTM-1.40.6+50-arm64-v8a.apk"
+}
