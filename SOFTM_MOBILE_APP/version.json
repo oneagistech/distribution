@@ -1,12 +1,9 @@
 {
-  "version": "1.40.3",
-  "buildNumber": 47,
-  "apkUrl": "https://github.com/oneagistech/distribution/releases/download/SOFTM_MOBILE_APP-v1.40.3%2B47/SOFTM-1.40.3+47.apk",
-  "sha256": "3fa3cd0562c7bd1bed378680c207fc1a9e5f7f5a121439a10133364d3c149b87",
-  "notes": "Device rules fixed and working on the phone: the burner answers unauthenticated API calls with 303 redirects, which the app now treats as a login challenge (one login with the stored device credentials, retry with the supervisor cookie); rules reads/writes fall back to the device CLI over MQTT (rules list / add / del / on / off) when no HTTP login exists; new rules send literal operators (above -> ">"). Also: manual location saved on the burner via POST /setLocation.",
+  "version": "1.40.4",
+  "buildNumber": 48,
+  "apkUrl": "https://github.com/oneagistech/distribution/releases/download/SOFTM_MOBILE_APP-v1.40.4%2B48/SOFTM-1.40.4+48.apk",
+  "sha256": "fb612f4f222eba8338e8346002faceaf961aa96c8a9789d32d704cb8cc66cac3",
+  "notes": "Rule alerts are off by default with two independent switches: when a device rule fires on the hardware (burner event/rule), Settings > Notifications > RULE ALERTS lets you enable the notification and the sound separately. The app now routes the burner-dialect event/<kind> MQTT plane into the Activity feed, so rule-fire events are visible and alertable. Also includes the 1.40.3 rules fix (303 auth-challenge handling, MQTT rules fallback, literal operators).",
   "mandatory": false,
-  "publishedAt": "2026-11-30T08:00:43Z"
+  "publishedAt": "2026-11-30T12:30:00Z"
 }
-
-
-
