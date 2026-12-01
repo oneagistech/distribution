@@ -1,26 +1,26 @@
 {
-    "version":  "1.40.6",
-    "buildNumber":  50,
-    "apkUrl":  "https://github.com/oneagistech/distribution/releases/download/SOFTM_MOBILE_APP-v1.40.6%2B50/SOFTM-1.40.6+50-arm64-v8a.apk",
-    "sha256":  "7a2d606a48745de08976305eabdb176dd7440c185a07bd5602f60f90daa29978",
+    "version":  "1.40.7",
+    "buildNumber":  51,
+    "apkUrl":  "https://github.com/oneagistech/distribution/releases/download/SOFTM_MOBILE_APP-v1.40.7%2B51/SOFTM-1.40.7+51-arm64-v8a.apk",
+    "sha256":  "8c5a9b5b5f0146143831c524452916cd349120a26da71d621a8b3cbe09bc63fd",
     "packages":  {
                      "arm64-v8a":  {
-                                       "file":  "SOFTM-1.40.6+50-arm64-v8a.apk",
-                                       "sha256":  "7a2d606a48745de08976305eabdb176dd7440c185a07bd5602f60f90daa29978",
-                                       "url":  "https://github.com/oneagistech/distribution/releases/download/SOFTM_MOBILE_APP-v1.40.6%2B50/SOFTM-1.40.6+50-arm64-v8a.apk"
+                                       "file":  "SOFTM-1.40.7+51-arm64-v8a.apk",
+                                       "sha256":  "8c5a9b5b5f0146143831c524452916cd349120a26da71d621a8b3cbe09bc63fd",
+                                       "url":  "https://github.com/oneagistech/distribution/releases/download/SOFTM_MOBILE_APP-v1.40.7%2B51/SOFTM-1.40.7+51-arm64-v8a.apk"
                                    },
                      "armeabi-v7a":  {
-                                         "file":  "SOFTM-1.40.6+50-armeabi-v7a.apk",
-                                         "sha256":  "73fc9df80d2cc942ffb31bb39e8bc1063487a14d72323f2addaeaac895a0ffb3",
-                                         "url":  "https://github.com/oneagistech/distribution/releases/download/SOFTM_MOBILE_APP-v1.40.6%2B50/SOFTM-1.40.6+50-armeabi-v7a.apk"
+                                         "file":  "SOFTM-1.40.7+51-armeabi-v7a.apk",
+                                         "sha256":  "60b634d5b0ff99fb00c903bb9380449793556b9ac4dcefd379366015b407efb8",
+                                         "url":  "https://github.com/oneagistech/distribution/releases/download/SOFTM_MOBILE_APP-v1.40.7%2B51/SOFTM-1.40.7+51-armeabi-v7a.apk"
                                      },
                      "x86_64":  {
-                                    "file":  "SOFTM-1.40.6+50-x86_64.apk",
-                                    "sha256":  "a9973d06dc7976a4e1d1b48d1123c91dc0f43c763d0904655f4928296c8581fc",
-                                    "url":  "https://github.com/oneagistech/distribution/releases/download/SOFTM_MOBILE_APP-v1.40.6%2B50/SOFTM-1.40.6+50-x86_64.apk"
+                                    "file":  "SOFTM-1.40.7+51-x86_64.apk",
+                                    "sha256":  "339347c82d742ffb7d5f7ce026796462bda67a8f6cc344e73b1710cca60ae5f3",
+                                    "url":  "https://github.com/oneagistech/distribution/releases/download/SOFTM_MOBILE_APP-v1.40.7%2B51/SOFTM-1.40.7+51-x86_64.apk"
                                 }
                  },
-    "notes":  "Per-ABI release packages: arm64 29.9 MB (was 87.7 MB universal), R8 shrinking, and a cold start cut from ~9 s to ~1.3 s.",
+    "notes":  "Silent IoT/event notifications: new softm_iot_events_silent channel (no sound, no vibration, badge kept), legacy ringing channel deleted on upgrade, every notification posted sound=false, app beep/tone/vibration switches are the only cues. Verified on clean install: channel mSound=null, posted SILENT, no E FileSource.",
     "mandatory":  false,
-    "publishedAt":  "2026-11-30T22:38:37Z"
+    "publishedAt":  "2026-12-01T01:27:22Z"
 }
