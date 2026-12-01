@@ -1,9 +1,18 @@
 ﻿{
   "project": "GAS_BURNER_IDF_V1R1",
   "appName": "GAS BURNER",
-  "latest": "2.4.26",
+  "latest": "2.4.27",
   "versions": [
-    {
+        {
+      "version": "2.4.27",
+      "appName": "GAS BURNER",
+      "bin": "GAS_BURNER_IDF_V1R1_v2.4.27.bin",
+      "url": "https://raw.githubusercontent.com/oneagistech/distribution/main/GAS_BURNER_IDF_V1R1/GAS_BURNER_IDF_V1R1_v2.4.27.bin",
+      "sha256": "361E55F1FFE06575FDEBE17898D0AF872922A0B11B71CA699D39562E957B463B",
+      "publishedAt": "2026-12-01T19:36:05Z",
+      "notes": "The backup defaults change: the TF card destination is ON, the schedule is ON and actually fires (DAILY at 03:00 local - the old default was every 0 minutes, i.e. manual only, so the device never wrote an archive on its own), the newest 30 archives are kept and anything older than 365 days is purged. The storage allowance stays unlimited. A device that was already configured adopts the new values once, on its next boot (cfgVer 3 -> 4): a number the operator changed is kept, while the two switches (schedule on/off, card destination on/off) follow the new factory setting. The device also repairs its own storage now: the first failed write triggers a background repair (garbage collector, then a write-and-rename probe, then the IDF consistency check only if the flash still refuses writes), a log file that can no longer be appended to is started again from scratch, the configuration and the history are written fresh to a staging file first, and the console verbs storage repair and storage gc run the repairs by hand. Same endpoints, same field names, same commands and MQTT topics, /status still has 68 top-level keys."
+    },
+{
       "version": "2.4.26",
       "appName": "GAS BURNER",
       "bin": "GAS_BURNER_IDF_V1R1_v2.4.26.bin",
