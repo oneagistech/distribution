@@ -8,7 +8,7 @@ holds a manifest.json + README.md.
 
 ## Projects
 
-- SOFTM_MOBILE_APP/  (softm 1.40.2+46)  -> SOFTM_MOBILE_APP-v1.40.2+46 release (also 1.40.1+45, 1.40.0+44, 1.39.1+43)
+- SOFTM_MOBILE_APP/  (softm 1.40.7+51, per-ABI)  -> SOFTM_MOBILE_APP-v1.40.7+51 release (earlier: 1.40.6+50 ... 1.39.1+43)
 - SOFTM_STORE/       (0.18.3, 0.18.4)    -> SOFTM_STORE-v* releases
 - GAS_BURNER_IDF_V1R1/  (firmware 2.4.14)  -> GAS_BURNER_IDF_V1R1_v2.4.14.zip (in git, small)
 
