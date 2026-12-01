@@ -8,8 +8,8 @@
       "appName": "GAS BURNER",
       "bin": "GAS_BURNER_IDF_V1R1_v2.4.26.bin",
       "url": "https://raw.githubusercontent.com/oneagistech/distribution/main/GAS_BURNER_IDF_V1R1/GAS_BURNER_IDF_V1R1_v2.4.26.bin",
-      "sha256": "B00AD51C725795F37AA5366CE38AA03BB0FE2414A3135D20ED0E3BC20AB429F4",
-      "publishedAt": "2026-12-01T00:00:00Z",
+      "sha256": "F4501267B56CE4C5A7BD5B0FA54F13F68E6489DF1E5A82E25BBF1DA0C3A22A7F",
+      "publishedAt": "2026-12-01T00:43:26Z",
       "notes": "The four destructive Settings actions really run now: Delete all logs, Delete sensor data, Delete all user data and FACTORY RESET. The page used to send them as a GET whenever a POST carried no fields (an empty body is falsy in JavaScript), and the device only answers those four routes with POST - 405 Method Not Allowed, nothing deleted or formatted; the method is now explicit. The same fix repairs /locationRefresh, /register, /otaRollback and /otaStart. The mDNS configuration has its own Settings card with the primary hostname and the aliases as a CRUD list (one row per name, Edit / Delete / Add alias, four at most) instead of one buried \"Aliases (CSV)\" text box. Same endpoints, same field names, same commands and MQTT topics, /status still has 68 top-level keys."
     },
     {
