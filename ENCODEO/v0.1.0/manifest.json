@@ -1,0 +1,12 @@
+﻿{
+    "schemaVersion":  1,
+    "project":  "ENCODEO",
+    "version":  "0.1.0",
+    "versionCode":  1,
+    "commit":  "cfc22fb8d5891c5aad36020a527e6c95da7482a3",
+    "builtAt":  "2026-12-01T01:38:54+05:30",
+    "sourceIncluded":  false,
+    "secretsIncluded":  false,
+    "package":  null,
+    "install":  "Foundation release - no installable app APK at this version."
+}
