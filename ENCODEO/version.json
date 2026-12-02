@@ -1,13 +1,26 @@
 ﻿{
     "schemaVersion":  1,
     "project":  "ENCODEO",
-    "version":  "0.1.0",
-    "versionCode":  1,
-    "commit":  "cfc22fb8d5891c5aad36020a527e6c95da7482a3",
-    "builtAt":  "2026-12-01T01:38:54+05:30",
+    "version":  "0.2.0",
+    "versionCode":  2,
+    "commit":  "41a489350dfdefb25bad080760232a7161356a69",
+    "builtAt":  "2026-12-02T04:30:02Z",
     "sourceIncluded":  false,
     "secretsIncluded":  false,
-    "package":  null,
-    "install":  "Foundation release - no installable app APK at this version.",
-    "updatedAt":  "2026-12-02T04:22:51Z"
+    "package":  {
+                    "file":  "ENCODEO-v0.2.0.apk",
+                    "format":  "apk",
+                    "bytes":  81012587,
+                    "sha256":  "d5548ac756d304aa5376c47383355b503e13beb139dcc203fde1763e38b39674",
+                    "applicationId":  "com.encodo.app",
+                    "minSdk":  26,
+                    "targetSdk":  36,
+                    "releaseTag":  "ENCODO-v0.2.0",
+                    "download":  "https://github.com/oneagistech/distribution/releases/download/ENCODO-v0.2.0/ENCODEO-v0.2.0.apk"
+                },
+    "install":  "adb install -r ENCODEO-v0.2.0.apk",
+    "buildFixes":  [
+                       "proguard-dontwarn-optional-deps"
+                   ],
+    "updatedAt":  "2026-12-02T04:30:24Z"
 }
