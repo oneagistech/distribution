@@ -1,0 +1,22 @@
+﻿{
+    "schemaVersion":  1,
+    "project":  "ENCODEO",
+    "version":  "0.3.0",
+    "versionCode":  3,
+    "commit":  "3f7eab3ae4779d7870543bf8962bf6e8af1b528d",
+    "builtAt":  "2026-12-02T05:09:52Z",
+    "sourceIncluded":  false,
+    "secretsIncluded":  false,
+    "package":  {
+                    "file":  "ENCODEO-v0.3.0.apk",
+                    "format":  "apk",
+                    "bytes":  81065047,
+                    "sha256":  "7a0c17b8792aac6765f247a86cf431bfe43d0078a81a3d5152636d45d759ec2c",
+                    "applicationId":  "com.encodo.app",
+                    "minSdk":  26,
+                    "targetSdk":  36,
+                    "releaseTag":  "ENCODO-v0.3.0",
+                    "download":  "https://github.com/oneagistech/distribution/releases/download/ENCODO-v0.3.0/ENCODEO-v0.3.0.apk"
+                },
+    "install":  "adb install -r ENCODEO-v0.3.0.apk"
+}
