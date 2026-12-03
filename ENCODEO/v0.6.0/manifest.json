@@ -1,0 +1,22 @@
+﻿{
+    "schemaVersion":  1,
+    "project":  "ENCODEO",
+    "version":  "0.6.0",
+    "versionCode":  6,
+    "commit":  "505dc5b0402399b021bac62971b0c73329da4354",
+    "builtAt":  "2026-12-03T01:26:07Z",
+    "sourceIncluded":  false,
+    "secretsIncluded":  false,
+    "package":  {
+                    "file":  "ENCODEO-v0.6.0.apk",
+                    "format":  "apk",
+                    "bytes":  81378865,
+                    "sha256":  "381190eeb121cbe172986158a6eba5c893828ad62f166e840833051e12a2d83f",
+                    "applicationId":  "com.encodo.app",
+                    "minSdk":  26,
+                    "targetSdk":  36,
+                    "releaseTag":  "ENCODO-v0.6.0",
+                    "download":  "https://github.com/oneagistech/distribution/releases/download/ENCODO-v0.6.0/ENCODEO-v0.6.0.apk"
+                },
+    "install":  "adb install -r ENCODEO-v0.6.0.apk"
+}
