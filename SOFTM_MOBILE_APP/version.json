@@ -1,26 +1,26 @@
 {
-    "version":  "1.40.7",
-    "buildNumber":  51,
-    "apkUrl":  "https://github.com/oneagistech/distribution/releases/download/SOFTM_MOBILE_APP-v1.40.7%2B51/SOFTM-1.40.7+51-arm64-v8a.apk",
-    "sha256":  "8c5a9b5b5f0146143831c524452916cd349120a26da71d621a8b3cbe09bc63fd",
+    "version":  "1.42.1",
+    "buildNumber":  58,
+    "apkUrl":  "https://github.com/oneagistech/distribution/releases/download/SOFTM_MOBILE_APP-v1.42.1%2B58/SOFTM-1.42.1+58-arm64-v8a.apk",
+    "sha256":  "9bc9dd0ac496f28fe91be83c62331264479dd957c745b47067a5c929d8f4bb2c",
     "packages":  {
                      "arm64-v8a":  {
-                                       "file":  "SOFTM-1.40.7+51-arm64-v8a.apk",
-                                       "sha256":  "8c5a9b5b5f0146143831c524452916cd349120a26da71d621a8b3cbe09bc63fd",
-                                       "url":  "https://github.com/oneagistech/distribution/releases/download/SOFTM_MOBILE_APP-v1.40.7%2B51/SOFTM-1.40.7+51-arm64-v8a.apk"
+                                       "file":  "SOFTM-1.42.1+58-arm64-v8a.apk",
+                                       "sha256":  "9bc9dd0ac496f28fe91be83c62331264479dd957c745b47067a5c929d8f4bb2c",
+                                       "url":  "https://github.com/oneagistech/distribution/releases/download/SOFTM_MOBILE_APP-v1.42.1%2B58/SOFTM-1.42.1+58-arm64-v8a.apk"
                                    },
                      "armeabi-v7a":  {
-                                         "file":  "SOFTM-1.40.7+51-armeabi-v7a.apk",
-                                         "sha256":  "60b634d5b0ff99fb00c903bb9380449793556b9ac4dcefd379366015b407efb8",
-                                         "url":  "https://github.com/oneagistech/distribution/releases/download/SOFTM_MOBILE_APP-v1.40.7%2B51/SOFTM-1.40.7+51-armeabi-v7a.apk"
+                                         "file":  "SOFTM-1.42.1+58-armeabi-v7a.apk",
+                                         "sha256":  "3b4f8c76c6c259d73b1faa9e3fa76f7d874119e835abc44d98351588e2259703",
+                                         "url":  "https://github.com/oneagistech/distribution/releases/download/SOFTM_MOBILE_APP-v1.42.1%2B58/SOFTM-1.42.1+58-armeabi-v7a.apk"
                                      },
                      "x86_64":  {
-                                    "file":  "SOFTM-1.40.7+51-x86_64.apk",
-                                    "sha256":  "339347c82d742ffb7d5f7ce026796462bda67a8f6cc344e73b1710cca60ae5f3",
-                                    "url":  "https://github.com/oneagistech/distribution/releases/download/SOFTM_MOBILE_APP-v1.40.7%2B51/SOFTM-1.40.7+51-x86_64.apk"
+                                    "file":  "SOFTM-1.42.1+58-x86_64.apk",
+                                    "sha256":  "aad5ed3a446064b0fa44c80f00c999d8acf1dee824d5fce26cd39605d75995a7",
+                                    "url":  "https://github.com/oneagistech/distribution/releases/download/SOFTM_MOBILE_APP-v1.42.1%2B58/SOFTM-1.42.1+58-x86_64.apk"
                                 }
                  },
-    "notes":  "Silent IoT/event notifications: new softm_iot_events_silent channel (no sound, no vibration, badge kept), legacy ringing channel deleted on upgrade, every notification posted sound=false, app beep/tone/vibration switches are the only cues. Verified on clean install: channel mSound=null, posted SILENT, no E FileSource.",
+    "notes":  "App Updates is rebuilt around the version you want to install: the current-version card owns Check (spinner + result message) and a dedicated Update to latest action; the Version to install card shows notes, highlights and changelog before Download / Install / Share; Version history lists the three newest builds in slim icon-led rows with Show older versions and a Share action on every row. Check now joins the automatic startup scan instead of silently doing nothing. Google sign-in uses the device Google profile (auto-select, chooser, or email prompt) on both sign-in and registration.",
     "mandatory":  false,
-    "publishedAt":  "2026-12-01T01:27:22Z"
+    "publishedAt":  "2026-12-05T10:49:57Z"
 }

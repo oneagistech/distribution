@@ -1,0 +1,34 @@
+{
+    "schemaVersion":  2,
+    "project":  "SOFTM_MOBILE_APP",
+    "version":  "1.41.0",
+    "build":  54,
+    "commit":  "1aa792a38c7015d58112ef4dbd5012d4dfa4ff08",
+    "builtAt":  "2026-12-05T10:32:08Z",
+    "sourceIncluded":  false,
+    "secretsIncluded":  false,
+    "package":  {
+                    "file":  "SOFTM-1.41.0+54-arm64-v8a.apk",
+                    "format":  "apk",
+                    "sha256":  "c1cb9694f46e7f6f00ebdae98f9f3d338e752453e92c3bc10189c83d4770b982"
+                },
+    "packages":  {
+                     "arm64-v8a":  {
+                                       "file":  "SOFTM-1.41.0+54-arm64-v8a.apk",
+                                       "sha256":  "c1cb9694f46e7f6f00ebdae98f9f3d338e752453e92c3bc10189c83d4770b982",
+                                       "url":  "https://github.com/oneagistech/distribution/releases/download/SOFTM_MOBILE_APP-v1.41.0%2B54/SOFTM-1.41.0+54-arm64-v8a.apk"
+                                   },
+                     "armeabi-v7a":  {
+                                         "file":  "SOFTM-1.41.0+54-armeabi-v7a.apk",
+                                         "sha256":  "9beba17b629c58d69832b3855c70ebe85d1f07d3bdc696adfa1d61979e8a5a1d",
+                                         "url":  "https://github.com/oneagistech/distribution/releases/download/SOFTM_MOBILE_APP-v1.41.0%2B54/SOFTM-1.41.0+54-armeabi-v7a.apk"
+                                     },
+                     "x86_64":  {
+                                    "file":  "SOFTM-1.41.0+54-x86_64.apk",
+                                    "sha256":  "239b0d1b4d68e033e240d7d9577c156622817f65ace270d158c0b30f440d3bb8",
+                                    "url":  "https://github.com/oneagistech/distribution/releases/download/SOFTM_MOBILE_APP-v1.41.0%2B54/SOFTM-1.41.0+54-x86_64.apk"
+                                }
+                 },
+    "release":  "SOFTM_MOBILE_APP-v1.41.0+54",
+    "downloadUrl":  "https://github.com/oneagistech/distribution/releases/download/SOFTM_MOBILE_APP-v1.41.0%2B54/SOFTM-1.41.0+54-arm64-v8a.apk"
+}
