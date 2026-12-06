@@ -1,8 +1,17 @@
 ﻿{
   "project": "GAS_BURNER_IDF_V1R1",
   "appName": "GAS BURNER",
-  "latest": "2.4.29",
+  "latest": "2.4.30",
   "versions": [
+    {
+      "version": "2.4.30",
+      "appName": "GAS BURNER",
+      "bin": "GAS_BURNER_IDF_V1R1_v2.4.30.bin",
+      "url": "https://raw.githubusercontent.com/oneagistech/distribution/main/GAS_BURNER_IDF_V1R1/GAS_BURNER_IDF_V1R1_v2.4.30.bin",
+      "sha256": "B955BBEF901D135C302C10FC25E4500AA04D4A4FAA26927F6B2331169CD521F1",
+      "publishedAt": "2026-12-06T08:43:22Z",
+      "notes": "One thermostat: the Minimum Temperature / Maximum Temperature rules and the AUTO heat band were two separate stores, so setting 70 / 80 in the rules left the band - and the graph, which draws the band - at 36 / 39. They are mirrored now. Every rule-table change (rule editor, wizard, pack install, POST /setRules, MQTT control/rules) adopts the rule values into heatOnBelow / heatOffAbove, moving the graph lines, the Details chips, the dashboard, the All-in-One RANGE rows, the Settings -> Thermostat card, the pack generator and the real AUTO control together; and saving the Thermostat card or running set heatOnBelow / set heatOffAbove writes the values back into those two rules. Only the rule's value and its generated description are touched - source, compare, action, enable flag and a description the operator wrote are kept. A board that already holds 70 / 80 in its rules adopts them once on the next boot, so an existing mismatch heals without retyping. The same 0..99 clamp and positive-width hysteresis apply, AUTO is never switched by the sync, and an unchanged save is a no-op (no rules revision bump, no flash write). Same endpoints, same field names, same commands and MQTT topics; /status still has 68 top-level keys."
+    },
     {
       "version": "2.4.29",
       "appName": "GAS BURNER",
