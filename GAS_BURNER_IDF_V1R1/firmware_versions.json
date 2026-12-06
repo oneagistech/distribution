@@ -1,8 +1,17 @@
 ﻿{
   "project": "GAS_BURNER_IDF_V1R1",
   "appName": "GAS BURNER",
-  "latest": "2.4.30",
+  "latest": "2.4.31",
   "versions": [
+    {
+      "version": "2.4.31",
+      "appName": "GAS BURNER",
+      "bin": "GAS_BURNER_IDF_V1R1_v2.4.31.bin",
+      "url": "https://raw.githubusercontent.com/oneagistech/distribution/main/GAS_BURNER_IDF_V1R1/GAS_BURNER_IDF_V1R1_v2.4.31.bin",
+      "sha256": "61D4CBD33D49C01E7AD810D70A61539590858FBAF93C0D17E88B30BAD8AD22DD",
+      "publishedAt": "2026-12-06T23:30:37Z",
+      "notes": "2.4.31 - full function audit fixed: the main loop can no longer hang on network I/O (HTTP time fallback + tz-detect + auto-OTA moved to worker tasks; root cause proven by coredump: main starved the watchdog inside a hung TLS handshake), the safety latch is mutex-clean end to end, OTA cannot self-downgrade or brick (manifest version compare, no URL rewrite-back, one global OTA mutex, MQTT size-mismatch abort, rollback slot validation, POST /otaStart now answers 202 and flashes on a worker), MQTT inbound frames up to 8 kB, control/gpio|stream|rules and firmware/* RBAC-gated, rule THENs run as supervisor, the documented wifi add|del|on|off|clear|test commands exist, the web UI escape function really escapes (351 sinks were raw), cookies carry SameSite=Strict, /api/v1/config masks the three secrets below supervisor with a ******** sentinel the save treats as keep, garbage set values are rejected, SD operations refuse to race a running backup. No endpoint, command, MQTT topic or /status key removed; /status still has 68 top-level keys."
+    },
     {
       "version": "2.4.30",
       "appName": "GAS BURNER",
