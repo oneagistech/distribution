@@ -1,26 +1,26 @@
 {
-    "version":  "1.42.1",
-    "buildNumber":  58,
-    "apkUrl":  "https://github.com/oneagistech/distribution/releases/download/SOFTM_MOBILE_APP-v1.42.1%2B58/SOFTM-1.42.1+58-arm64-v8a.apk",
-    "sha256":  "9bc9dd0ac496f28fe91be83c62331264479dd957c745b47067a5c929d8f4bb2c",
+    "version":  "1.44.1",
+    "buildNumber":  62,
+    "apkUrl":  "https://github.com/oneagistech/distribution/releases/download/SOFTM_MOBILE_APP-v1.44.1%2B62/SOFTM-1.44.1+62-arm64-v8a.apk",
+    "sha256":  "59ab3015e8f73e77946de4489c1617656831fc962794e916d536b1321aabd740",
     "packages":  {
                      "arm64-v8a":  {
-                                       "file":  "SOFTM-1.42.1+58-arm64-v8a.apk",
-                                       "sha256":  "9bc9dd0ac496f28fe91be83c62331264479dd957c745b47067a5c929d8f4bb2c",
-                                       "url":  "https://github.com/oneagistech/distribution/releases/download/SOFTM_MOBILE_APP-v1.42.1%2B58/SOFTM-1.42.1+58-arm64-v8a.apk"
+                                       "file":  "SOFTM-1.44.1+62-arm64-v8a.apk",
+                                       "sha256":  "59ab3015e8f73e77946de4489c1617656831fc962794e916d536b1321aabd740",
+                                       "url":  "https://github.com/oneagistech/distribution/releases/download/SOFTM_MOBILE_APP-v1.44.1%2B62/SOFTM-1.44.1+62-arm64-v8a.apk"
                                    },
                      "armeabi-v7a":  {
-                                         "file":  "SOFTM-1.42.1+58-armeabi-v7a.apk",
-                                         "sha256":  "3b4f8c76c6c259d73b1faa9e3fa76f7d874119e835abc44d98351588e2259703",
-                                         "url":  "https://github.com/oneagistech/distribution/releases/download/SOFTM_MOBILE_APP-v1.42.1%2B58/SOFTM-1.42.1+58-armeabi-v7a.apk"
+                                         "file":  "SOFTM-1.44.1+62-armeabi-v7a.apk",
+                                         "sha256":  "a601aba45505a17fbe1cefa2715832efe053f102741c515d33752702bdbf58da",
+                                         "url":  "https://github.com/oneagistech/distribution/releases/download/SOFTM_MOBILE_APP-v1.44.1%2B62/SOFTM-1.44.1+62-armeabi-v7a.apk"
                                      },
                      "x86_64":  {
-                                    "file":  "SOFTM-1.42.1+58-x86_64.apk",
-                                    "sha256":  "aad5ed3a446064b0fa44c80f00c999d8acf1dee824d5fce26cd39605d75995a7",
-                                    "url":  "https://github.com/oneagistech/distribution/releases/download/SOFTM_MOBILE_APP-v1.42.1%2B58/SOFTM-1.42.1+58-x86_64.apk"
+                                    "file":  "SOFTM-1.44.1+62-x86_64.apk",
+                                    "sha256":  "84ab204a096b012d42896c3e046659d29cbdaeb4e558148a1101befcfcee2141",
+                                    "url":  "https://github.com/oneagistech/distribution/releases/download/SOFTM_MOBILE_APP-v1.44.1%2B62/SOFTM-1.44.1+62-x86_64.apk"
                                 }
                  },
-    "notes":  "App Updates is rebuilt around the version you want to install: the current-version card owns Check (spinner + result message) and a dedicated Update to latest action; the Version to install card shows notes, highlights and changelog before Download / Install / Share; Version history lists the three newest builds in slim icon-led rows with Show older versions and a Share action on every row. Check now joins the automatic startup scan instead of silently doing nothing. Google sign-in uses the device Google profile (auto-select, chooser, or email prompt) on both sign-in and registration.",
+    "notes":  "Page view from the phone now really mirrors to the account (shared BackendClient + optional updatedAt in the DTO); the chosen gateway channel is remembered across restarts (NetworkManager.select writes GatewayCache); HTTP failures are logged (SOFTM_HTTP); the notification bell can no longer serve a stale 304 (Cache-Control: no-store), the phone\u0027s bell shows the real store with an offline banner, a 60 s badge and clear-read; Rows/List also arrange the dashboard\u0027s inner counters.",
     "mandatory":  false,
-    "publishedAt":  "2026-12-05T10:49:57Z"
+    "publishedAt":  "2026-12-07T06:43:26Z"
 }
