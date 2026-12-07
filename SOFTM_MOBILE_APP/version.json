@@ -1,26 +1,26 @@
 {
-    "version":  "1.45.0",
-    "buildNumber":  63,
-    "apkUrl":  "https://github.com/oneagistech/distribution/releases/download/SOFTM_MOBILE_APP-v1.45.0%2B63/SOFTM-1.45.0+63-arm64-v8a.apk",
-    "sha256":  "7f3b7f0525378c11209420710fc82e4db82bd13e7635d31af95d7495d96348a5",
+    "version":  "1.46.0",
+    "buildNumber":  64,
+    "apkUrl":  "https://github.com/oneagistech/distribution/releases/download/SOFTM_MOBILE_APP-v1.46.0%2B64/SOFTM-1.46.0+64-arm64-v8a.apk",
+    "sha256":  "9fdf0d70e02602c32379b73f57ae376d5066b48a7e906c06195a48a9d969a763",
     "packages":  {
                      "arm64-v8a":  {
-                                       "file":  "SOFTM-1.45.0+63-arm64-v8a.apk",
-                                       "sha256":  "7f3b7f0525378c11209420710fc82e4db82bd13e7635d31af95d7495d96348a5",
-                                       "url":  "https://github.com/oneagistech/distribution/releases/download/SOFTM_MOBILE_APP-v1.45.0%2B63/SOFTM-1.45.0+63-arm64-v8a.apk"
+                                       "file":  "SOFTM-1.46.0+64-arm64-v8a.apk",
+                                       "sha256":  "9fdf0d70e02602c32379b73f57ae376d5066b48a7e906c06195a48a9d969a763",
+                                       "url":  "https://github.com/oneagistech/distribution/releases/download/SOFTM_MOBILE_APP-v1.46.0%2B64/SOFTM-1.46.0+64-arm64-v8a.apk"
                                    },
                      "armeabi-v7a":  {
-                                         "file":  "SOFTM-1.45.0+63-armeabi-v7a.apk",
-                                         "sha256":  "28ed9ae491f7b56e1de9fa18ad5e86559953cba3d8c3cecb14e86d90a32c7347",
-                                         "url":  "https://github.com/oneagistech/distribution/releases/download/SOFTM_MOBILE_APP-v1.45.0%2B63/SOFTM-1.45.0+63-armeabi-v7a.apk"
+                                         "file":  "SOFTM-1.46.0+64-armeabi-v7a.apk",
+                                         "sha256":  "1600a50e6de2ec8e835114bb046937d53d0dbd8f2fe18a1d49629270d0d715ee",
+                                         "url":  "https://github.com/oneagistech/distribution/releases/download/SOFTM_MOBILE_APP-v1.46.0%2B64/SOFTM-1.46.0+64-armeabi-v7a.apk"
                                      },
                      "x86_64":  {
-                                    "file":  "SOFTM-1.45.0+63-x86_64.apk",
-                                    "sha256":  "fef8e9bbacd7778c0cec9b5270d67cfe8923bf6b91b4b28c74c930efa49ba719",
-                                    "url":  "https://github.com/oneagistech/distribution/releases/download/SOFTM_MOBILE_APP-v1.45.0%2B63/SOFTM-1.45.0+63-x86_64.apk"
+                                    "file":  "SOFTM-1.46.0+64-x86_64.apk",
+                                    "sha256":  "26cb1c683a2748b5b28464bc14fa63c5511a6a26ca3195509ae9d77e82bd3e66",
+                                    "url":  "https://github.com/oneagistech/distribution/releases/download/SOFTM_MOBILE_APP-v1.46.0%2B64/SOFTM-1.46.0+64-x86_64.apk"
                                 }
                  },
-    "notes":  "Phone app bar ends with your account avatar: one sheet holds account management, licences, access, history, CRM, launcher, settings, colour scheme and sign out. Colour scheme and Page view now mirror to the account from every device. Notification bell shows the live unread badge.",
+    "notes":  "SOFTM 1.46.0 (build 64): the SOFTM mark no longer sits on a white tile. Transparent logo that rotates and zooms on the 12s loop on Android, iOS, web and desktop; brand-gradient Android cold-start window; brand-violet iOS launch screen; transparent launcher and PWA icons.",
     "mandatory":  false,
-    "publishedAt":  "2026-12-07T09:30:51Z"
+    "publishedAt":  "2026-12-07T22:18:55Z"
 }
