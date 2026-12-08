@@ -1,178 +1,178 @@
-{
-  "project": "GAS_BURNER_IDF_V1R1",
-  "appName": "GAS BURNER",
-  "latest": "2.4.33",
-  "versions": [
-    {
-      "version": "2.4.33",
-      "appName": "GAS BURNER",
-      "bin": "GAS_BURNER_IDF_V1R1_v2.4.33.bin",
-      "url": "https://raw.githubusercontent.com/oneagistech/distribution/main/GAS_BURNER_IDF_V1R1/GAS_BURNER_IDF_V1R1_v2.4.33.bin",
-      "sha256": "646EB78357495D149B6E7B85E9FB0B61D6A68FC0A6E46675CEB790D83B8F5A83",
-      "publishedAt": "2026-12-08T00:00:00Z",
-      "notes": "2.4.33 - the web console is fast and the factory login is back. MEASURED BEFORE: 916 kB and 1.74 s for EVERY page load - the shell asset was sent uncompressed with Cache-Control: no-store, so nothing was ever reused. NOW: the shell is a build-time gzip asset (910 kB -> 270,749 B on the wire, measured 1.74 s -> 0.58 s for a first load), it carries a strong ETag (firmware version + payload hash) and Cache-Control: public, max-age=3600, must-revalidate, and a conditional GET answers 304 with no body - a repeat visit measures 199-334 ms to DOMContentLoaded in a real browser with no console errors. The dynamic island (status + cfg) moved out of the page into the new GET /island.js (6 kB, no-store): the page itself is now a static, cacheable asset, while the island stays role-masked exactly like /api/v1/config and escaped for the script context; it accepts every auth path (session cookie, remember-me cookie, X-Burner-Token). The factory credential is admin/admin again - the 2.4.32 A1 auto-rotation to a per-device random password was removed on the operator's request; everything else stays (the password is stored salted-hashed, the login is still rate-limited with a non-blocking Retry-After backoff, cookies are HttpOnly + SameSite=Strict, the destructive/OTA/RBAC routes still need superadmin) and the board prints a loud warning on the serial console while the default password is in use; change it in Settings -> Security (the card asks for the current password). Two lockout/speed defects are fixed with it: a login from an address that already owns a session now REPLACES its own session instead of filling the 6-slot table and locking everybody out (\"Too many active sessions - try again in a few minutes\"), and the Settings -> Network \"Test connectivity\" card no longer blocks the single httpd task for 15.2 s - getaddrinfo() had no timeout, so the resolve now runs on its own task with a 2.5 s budget (the answer carries resolve.timeout) and the reachability probes use a 300 ms budget; the card answers in 1-3.5 s. A build-system defect found by the live bench is fixed too: an edit to the shell asset did not refresh the embedded gzip file (CMake re-configures on index.html now), so a UI change could silently not ship. No endpoint, field name, command or MQTT topic removed; /status still has 68 top-level keys; /island.js is additive."
-    },
-    {
-      "version": "2.4.32",
-      "appName": "GAS BURNER",
-      "bin": "GAS_BURNER_IDF_V1R1_v2.4.32.bin",
-      "url": "https://raw.githubusercontent.com/oneagistech/distribution/main/GAS_BURNER_IDF_V1R1/GAS_BURNER_IDF_V1R1_v2.4.32.bin",
-      "sha256": "2542B909518F1763C05CEE7BCE67445FCEAEBE5B31F9B0EF1440E460D55372C4",
-      "publishedAt": "2026-12-08T00:00:00Z",
-      "notes": "2.4.32 - all 75 findings of the dedicated security audit fixed. The two P0s: the MQTT control plane defaults to read-only (viewer channel role, explicit gates on the previously-ungated control/set|command, cmd/request and cfg/desired planes, the channel can never write credentials or its own role, and the role is clamped to viewer on a passwordless public broker); and factory credentials are gone (a board still on the public admin/admin or legacy burner password gets a per-device random one at boot, printed on the serial console; the provisioning AP ships off and never arms open - a random WPA2 password is generated; the seeded operator/engineer/auditor accounts ship disabled). The page island escapes the script context at one choke point and applies the same secret masking as /api/v1/config - the stored-XSS breakout proven on 2.4.31 is dead, and wifiJson/backupAccessKey/webhook/otaUrl are masked below supervisor too. Credentials move to salted SHA-256 at rest (user rows, console password, the 30-day remember token); password changes require the current password and sign every browser out; login gets per-source exponential backoff and rejects cross-site POSTs; the session table no longer evicts other users' live sessions; secret values are redacted from every log line. OTA is https-only with per-hop redirect scheme re-validation, the manifest is fail-closed and its sha256 is verified over the streamed image before the boot slot moves, and app rollback is now actually enabled (CONFIG_BOOTLOADER_APP_ROLLBACK_ENABLE - the 15 s mark-valid code existed but the bootloader option was never set). DoS guards: JSON nesting capped at 32 before cJSON parses (the ~150-level recursion smashed the 24 kB httpd stack), MQTT reassembly capped at 8 kB, the CLI string cap table applies on the web path, log lines strip control characters, request-body drains are bounded. Defaults change: the telemetry stream ships off, S3 backups are https-only and carry a sanitized config (credential fields removed), the webhook sink refuses http to public hosts, time/tz fallbacks are TLS-only with charset-validated zone names. Tier changes: /setOta and /setTime are superadmin (the 2.4.31 note that /setOta was already superadmin was doc-vs-code drift - the fix had landed on the CLI only), CLI wifi scan is control, set mqttrole is superadmin. The outbound MQTT publish buffer floor is 8 kB (2 kB silently dropped full snapshots). The live bench run also caught two of our own regressions before shipping: the login backoff enforced its wait with a blocking delay on the single httpd task (now refused non-blocking with Retry-After, so a guesser cannot freeze the web UI), and the new TLS-only time fallback indexed a 2-entry URL array with i<3, which panic-rebooted the board whenever both HTTPS time sources were unreachable. No endpoint, field name, command or MQTT topic removed; /status still has 68 top-level keys."
-    },
-    {
-      "version": "2.4.31",
-      "appName": "GAS BURNER",
-      "bin": "GAS_BURNER_IDF_V1R1_v2.4.31.bin",
-      "url": "https://raw.githubusercontent.com/oneagistech/distribution/main/GAS_BURNER_IDF_V1R1/GAS_BURNER_IDF_V1R1_v2.4.31.bin",
-      "sha256": "9304138AA59AC0170C01A34FB2874DA51E83273CA10316F9E91A7E2D51CD7384",
-      "publishedAt": "2026-12-07T00:06:48Z",
-      "notes": "2.4.31 - full function audit fixed: the main loop can no longer hang on network I/O (HTTP time fallback + tz-detect + auto-OTA moved to worker tasks; root cause proven by coredump: main starved the watchdog inside a hung TLS handshake), the safety latch is mutex-clean end to end, OTA cannot self-downgrade or brick (manifest version compare, no URL rewrite-back, one global OTA mutex, MQTT size-mismatch abort, rollback slot validation, POST /otaStart now answers 202 and flashes on a worker), MQTT inbound frames up to 8 kB, control/gpio|stream|rules and firmware/* RBAC-gated, rule THENs run as supervisor, the documented wifi add|del|on|off|clear|test commands exist, the web UI escape function really escapes (351 sinks were raw), cookies carry SameSite=Strict, /api/v1/config masks the three secrets below supervisor with a ******** sentinel the save treats as keep, garbage set values are rejected, SD operations refuse to race a running backup. No endpoint, command, MQTT topic or /status key removed; /status still has 68 top-level keys."
-    },
-    {
-      "version": "2.4.30",
-      "appName": "GAS BURNER",
-      "bin": "GAS_BURNER_IDF_V1R1_v2.4.30.bin",
-      "url": "https://raw.githubusercontent.com/oneagistech/distribution/main/GAS_BURNER_IDF_V1R1/GAS_BURNER_IDF_V1R1_v2.4.30.bin",
-      "sha256": "B955BBEF901D135C302C10FC25E4500AA04D4A4FAA26927F6B2331169CD521F1",
-      "publishedAt": "2026-12-06T08:43:22Z",
-      "notes": "One thermostat: the Minimum Temperature / Maximum Temperature rules and the AUTO heat band were two separate stores, so setting 70 / 80 in the rules left the band - and the graph, which draws the band - at 36 / 39. They are mirrored now. Every rule-table change (rule editor, wizard, pack install, POST /setRules, MQTT control/rules) adopts the rule values into heatOnBelow / heatOffAbove, moving the graph lines, the Details chips, the dashboard, the All-in-One RANGE rows, the Settings -> Thermostat card, the pack generator and the real AUTO control together; and saving the Thermostat card or running set heatOnBelow / set heatOffAbove writes the values back into those two rules. Only the rule's value and its generated description are touched - source, compare, action, enable flag and a description the operator wrote are kept. A board that already holds 70 / 80 in its rules adopts them once on the next boot, so an existing mismatch heals without retyping. The same 0..99 clamp and positive-width hysteresis apply, AUTO is never switched by the sync, and an unchanged save is a no-op (no rules revision bump, no flash write). Same endpoints, same field names, same commands and MQTT topics; /status still has 68 top-level keys."
-    },
-    {
-      "version": "2.4.29",
-      "appName": "GAS BURNER",
-      "bin": "GAS_BURNER_IDF_V1R1_v2.4.29.bin",
-      "url": "https://raw.githubusercontent.com/oneagistech/distribution/main/GAS_BURNER_IDF_V1R1/GAS_BURNER_IDF_V1R1_v2.4.29.bin",
-      "sha256": "AAFB5B1B041A16F3BC967A6960FB563C17B8897966C325A91615A659977E27F6",
-      "publishedAt": "2026-12-06T06:18:59Z",
-      "notes": "The graph thresholds now come from the device: Minimum Temperature, Maximum Temperature and the over-temperature trip are read live from /status (falling back to /historyData only when absent), and the heat band can be edited in Settings -> Thermostat, which posts only the two temperature fields so AUTO is never touched; the Call for heat / Comfort reached rules are renamed once, keeping their conditions and any description the operator wrote. mDNS is repaired end to end: the W5500 no longer drops multicast at the MAC level (the netif is created before the driver is attached, so lwIP's multicast join never reached the chip), and burner.local now answers with every live IPv4 address the board has - Ethernet first, de-duplicated, link-local skipped - instead of a single address that could belong to the other link. An Ethernet disconnect or stop, and a Wi-Fi disconnect, republish the name on the next main-loop tick, so a dead address leaves the answer immediately; each alias is added exactly once, replaced only when its address set changes, and removed when it leaves the configuration (a duplicate such as burner,burner is collapsed). Settings -> mDNS -> Live responder prints the address beside each alias, and GET /api/v1/network exposes it as mdns.aliasIp. One honest limit: some routers do not pass multicast between Wi-Fi and wired ports, so a wired board cannot be resolved by name from such a Wi-Fi client - the Network card shows the IP to use instead. Same endpoints, same field names, same commands and MQTT topics; /status still has 68 top-level keys."
-    },
-    {
-      "version": "2.4.27",
-      "appName": "GAS BURNER",
-      "bin": "GAS_BURNER_IDF_V1R1_v2.4.27.bin",
-      "url": "https://raw.githubusercontent.com/oneagistech/distribution/main/GAS_BURNER_IDF_V1R1/GAS_BURNER_IDF_V1R1_v2.4.27.bin",
-      "sha256": "361E55F1FFE06575FDEBE17898D0AF872922A0B11B71CA699D39562E957B463B",
-      "publishedAt": "2026-12-01T19:36:05Z",
-      "notes": "The backup defaults change: the TF card destination is ON, the schedule is ON and actually fires (DAILY at 03:00 local - the old default was every 0 minutes, i.e. manual only, so the device never wrote an archive on its own), the newest 30 archives are kept and anything older than 365 days is purged. The storage allowance stays unlimited. A device that was already configured adopts the new values once, on its next boot (cfgVer 3 -> 4): a number the operator changed is kept, while the two switches (schedule on/off, card destination on/off) follow the new factory setting. The device also repairs its own storage now: the first failed write triggers a background repair (garbage collector, then a write-and-rename probe, then the IDF consistency check only if the flash still refuses writes), a log file that can no longer be appended to is started again from scratch, the configuration and the history are written fresh to a staging file first, and the console verbs storage repair and storage gc run the repairs by hand. Same endpoints, same field names, same commands and MQTT topics, /status still has 68 top-level keys."
-    },
-    {
-      "version": "2.4.26",
-      "appName": "GAS BURNER",
-      "bin": "GAS_BURNER_IDF_V1R1_v2.4.26.bin",
-      "url": "https://raw.githubusercontent.com/oneagistech/distribution/main/GAS_BURNER_IDF_V1R1/GAS_BURNER_IDF_V1R1_v2.4.26.bin",
-      "sha256": "F4501267B56CE4C5A7BD5B0FA54F13F68E6489DF1E5A82E25BBF1DA0C3A22A7F",
-      "publishedAt": "2026-12-01T00:43:26Z",
-      "notes": "The four destructive Settings actions really run now: Delete all logs, Delete sensor data, Delete all user data and FACTORY RESET. The page used to send them as a GET whenever a POST carried no fields (an empty body is falsy in JavaScript), and the device only answers those four routes with POST - 405 Method Not Allowed, nothing deleted or formatted; the method is now explicit. The same fix repairs /locationRefresh, /register, /otaRollback and /otaStart. The mDNS configuration has its own Settings card with the primary hostname and the aliases as a CRUD list (one row per name, Edit / Delete / Add alias, four at most) instead of one buried \"Aliases (CSV)\" text box. Same endpoints, same field names, same commands and MQTT topics, /status still has 68 top-level keys."
-    },
-    {
-      "version": "2.4.25",
-      "appName": "GAS BURNER",
-      "bin": "GAS_BURNER_IDF_V1R1_v2.4.25.bin",
-      "url": "https://raw.githubusercontent.com/oneagistech/distribution/main/GAS_BURNER_IDF_V1R1/GAS_BURNER_IDF_V1R1_v2.4.25.bin",
-      "sha256": "E3B40F123F2C6EE174F01908698E927CB288D6476D3040502D6D5B43619E650A",
-      "publishedAt": "2026-11-30T14:07:33Z",
-      "notes": "The All-in-One panel scrolls again - with the mouse wheel and with a finger - from anywhere on it (over a row, over a section header, over the little grip box, over the panel title bar); the panel still sizes itself to the screen, so nothing has to be dragged, sized or pinned. Every rule now describes its own value: the best-practice rules are re-written with the value they carry now (change 60 to 90 and the sentence says 90), a rule of the operator's own is described by its own source, comparison, value and action, the operator's own words are kept as a note, and the refreshed text is written back to the device so the page, the app and the API agree. The rule list keeps its serial numbers - editing a rule no longer moves it to the bottom. Same endpoints, same field names, same commands and MQTT topics, /status still has 68 top-level keys."
-    },
-    {
-      "version": "2.4.24",
-      "appName": "GAS BURNER",
-      "bin": "GAS_BURNER_IDF_V1R1_v2.4.24.bin",
-      "url": "https://raw.githubusercontent.com/oneagistech/distribution/main/GAS_BURNER_IDF_V1R1/GAS_BURNER_IDF_V1R1_v2.4.24.bin",
-      "sha256": "0001D3F099120FC5A9F907E1686D717ACE4C613B33AE09009E77764F5FFBC700",
-      "publishedAt": "2026-11-30T07:31:14Z",
-      "notes": "A Controls card with every operator switch in both layouts; every true ON/OFF control (burner START/STOP, auto heat, output, ignition, LED, timer START/STOP and PAUSE/RESUME) is a live slider synced to the polled status, with the action buttons right-aligned on the card edge; the All in One / Individual cards choice is one toggle slider in the Page view drawer (same place on every page); Grid tiles-per-row is Auto by default (picked from the panel width) with a 1-6 override, and the tiles read horizontally in four container tiers so nothing overflows; a new Device location card saves the operator location (name, longitude, latitude, altitude) with the new POST /setLocation and publishes it beside the internet fix; and the All-in-One panel sizes itself to the screen (auto height, auto section layout) so no manual adjustment is needed."
-    },
-    {
-      "version": "2.4.23",
-      "appName": "GAS BURNER",
-      "bin": "GAS_BURNER_IDF_V1R1_v2.4.23.bin",
-      "url": "https://raw.githubusercontent.com/oneagistech/distribution/main/GAS_BURNER_IDF_V1R1/GAS_BURNER_IDF_V1R1_v2.4.23.bin",
-      "sha256": "AF2969EEB57576138A0B99597C8D4397770DFA9DB83477EA40FEE33EEA80579E",
-      "publishedAt": "2026-11-29T15:38:06Z",
-      "notes": "Every section of the All-in-One panel is now resizable on its own, like an individual card: a corner grip per section sets its height and snaps it to full width, a double-click resets that one section, and every size is remembered per section (Reset section sizes in the Resize menu)."
-    },
-    {
-      "version": "2.4.22",
-      "appName": "GAS BURNER",
-      "bin": "GAS_BURNER_IDF_V1R1_v2.4.22.bin",
-      "url": "https://raw.githubusercontent.com/oneagistech/distribution/main/GAS_BURNER_IDF_V1R1/GAS_BURNER_IDF_V1R1_v2.4.22.bin",
-      "sha256": "802A7C324685327B2C98EC677F91E05578B9DB8D17CADFAA565F8B2D525FD639",
-      "publishedAt": "2026-11-29T11:44:23Z",
-      "notes": "All-in-One panel rebuilt: one coloured section per card (19), every fact in one aligned row (icon | label + description | live value | buttons), three views (Compact/Detailed/Grid) and a resize grip (width+height, presets, remembered)."
-    },
-    {
-      "version": "2.4.21",
-      "appName": "GAS BURNER",
-      "bin": "GAS_BURNER_IDF_V1R1_v2.4.21.bin",
-      "url": "https://raw.githubusercontent.com/oneagistech/distribution/main/GAS_BURNER_IDF_V1R1/GAS_BURNER_IDF_V1R1_v2.4.21.bin",
-      "sha256": "4B83A322AC99B0B8B546B0762A81072649C05A7DF65E9A892BE307434D919151",
-      "publishedAt": "2026-11-29T23:00:00Z",
-      "notes": "All junk chars fixed; header+menu on Terminal/Logs; capabilities panel with copy buttons; no scroller/overflow."
-    },
-    {
-      "version": "2.4.20",
-      "appName": "GAS BURNER",
-      "bin": "GAS_BURNER_IDF_V1R1_v2.4.20.bin",
-      "url": "https://raw.githubusercontent.com/oneagistech/distribution/main/GAS_BURNER_IDF_V1R1/GAS_BURNER_IDF_V1R1_v2.4.20.bin",
-      "sha256": "DE1D11B1C4A68CFB4A9F98C9A0EF0DA819B7193A51BAEBAD71E6A7A77FC832EE",
-      "publishedAt": "2026-11-29T20:00:00Z",
-      "notes": "Auto-check full scheduler: daily/weekdays/weekly/monthly/yearly/interval, weekday+time selectable, default monthly day-1 00:00."
-    },
-    {
-      "version": "2.4.19",
-      "appName": "GAS BURNER",
-      "bin": "GAS_BURNER_IDF_V1R1_v2.4.19.bin",
-      "url": "https://raw.githubusercontent.com/oneagistech/distribution/main/GAS_BURNER_IDF_V1R1/GAS_BURNER_IDF_V1R1_v2.4.19.bin",
-      "sha256": "5A06C75498EB2E37981B3C3DF3C7D110654C668F2D47D69AF9A59857743FA935",
-      "publishedAt": "2026-11-29T18:00:00Z",
-      "notes": "Notify + sound on firmware availability (fwVerLoad checks newer version)."
-    },
-    {
-      "version": "2.4.18",
-      "appName": "GAS BURNER",
-      "bin": "GAS_BURNER_IDF_V1R1_v2.4.18.bin",
-      "url": "https://raw.githubusercontent.com/oneagistech/distribution/main/GAS_BURNER_IDF_V1R1/GAS_BURNER_IDF_V1R1_v2.4.18.bin",
-      "sha256": "6b4a18715c5c8831c0b2858b859a4e09e932297cbba8a748f11b9ffeab13f9d4",
-      "publishedAt": "2026-11-29T16:00:00Z",
-      "notes": "Full OTA e2e: tabbed sources (listing/custom URL/local file/config), version picker with details, rollback."
-    },
-    {
-      "version": "2.4.17",
-      "appName": "GAS BURNER",
-      "bin": "GAS_BURNER_IDF_V1R1_v2.4.17.bin",
-      "url": "https://raw.githubusercontent.com/oneagistech/distribution/main/GAS_BURNER_IDF_V1R1/GAS_BURNER_IDF_V1R1_v2.4.17.bin",
-      "sha256": "88abd3899ce4e01eca363671beda36a4a0dc6fcb9e76397cfc96f7f9dd84e1e3",
-      "publishedAt": "2026-11-29T12:00:00Z",
-      "notes": "All mojibake (junk characters) removed from the web UI."
-    },
-    {
-      "version": "2.4.16",
-      "appName": "GAS BURNER",
-      "bin": "GAS_BURNER_IDF_V1R1_v2.4.16.bin",
-      "url": "https://raw.githubusercontent.com/oneagistech/distribution/main/GAS_BURNER_IDF_V1R1/GAS_BURNER_IDF_V1R1_v2.4.16.bin",
-      "sha256": "c5f1904e9e5a77cc62d990b0d75b5ad5139839f9af6a77693ba6315fe69d1140",
-      "publishedAt": "2026-11-29T10:00:00Z",
-      "notes": "OTA version lister fixed: onclick trigger, details card shows notes + SHA-256, no overflow."
-    },
-    {
-      "version": "2.4.15",
-      "appName": "GAS BURNER",
-      "bin": "GAS_BURNER_IDF_V1R1_v2.4.15.bin",
-      "url": "https://raw.githubusercontent.com/oneagistech/distribution/main/GAS_BURNER_IDF_V1R1/GAS_BURNER_IDF_V1R1_v2.4.15.bin",
-      "sha256": "50a6d986c117e1f1d6e3a6274254be5adeccbbd4633f29ee85a3068f1e026d17",
-      "publishedAt": "2026-11-29T08:00:00Z",
-      "notes": "OTA version switching from Settings; distribution repo pre-defined as default OTA URL."
-    },
-    {
-      "version": "2.4.14",
-      "appName": "GAS BURNER",
-      "bin": "GAS_BURNER_IDF_V1R1_v2.4.14.bin",
-      "url": "https://raw.githubusercontent.com/oneagistech/distribution/main/GAS_BURNER_IDF_V1R1/GAS_BURNER_IDF_V1R1_v2.4.14.bin",
-      "sha256": "03c54b8ff3a20279519794e4eec55315164eb041696111e1925584bd2038353e",
-      "publishedAt": "2026-11-28T12:00:00Z",
-      "notes": "Pinned full-bleed page toolbar; menu before header; uniform header height; horizontal animated rule chain; no gap between app bar and button panel."
-    }
-  ]
+﻿{
+    "project":  "GAS_BURNER_IDF_V1R1",
+    "appName":  "GAS BURNER",
+    "latest":  "2.4.33",
+    "versions":  [
+                     {
+                         "version":  "2.4.33",
+                         "appName":  "GAS BURNER",
+                         "bin":  "GAS_BURNER_IDF_V1R1_v2.4.33.bin",
+                         "url":  "https://raw.githubusercontent.com/oneagistech/distribution/main/GAS_BURNER_IDF_V1R1/GAS_BURNER_IDF_V1R1_v2.4.33.bin",
+                         "sha256":  "2E06AAB12F2AB3D1D4941C39A87DFC9C227C81E58731DDFB150C2F8FA48D9E63",
+                         "publishedAt":  "2026-12-08T20:17:09Z",
+                         "notes":  "2.4.33 - the web console is fast, the factory login is back, and \"Load versions\" finally loads the published firmware list. MEASURED BEFORE: 916 kB and 1.74 s for EVERY page load - the shell asset was sent uncompressed with Cache-Control: no-store, so nothing was ever reused. NOW: the shell is a build-time gzip asset (910 kB -\u003e 271,343 B on the wire, measured 1.74 s -\u003e 0.58 s for a first load), it carries a strong ETag (firmware version + payload hash) and Cache-Control: public, max-age=3600, must-revalidate, and a conditional GET answers 304 with no body - a repeat visit measures 199-334 ms to DOMContentLoaded in a real browser with no console errors. The dynamic island (status + cfg) moved out of the page into the new GET /island.js (6 kB, no-store): the page itself is now a static, cacheable asset, while the island stays role-masked exactly like /api/v1/config and escaped for the script context; it accepts every auth path (session cookie, remember-me cookie, X-Burner-Token). The factory credential is admin/admin again - the 2.4.32 A1 auto-rotation to a per-device random password was removed on the operator\u0027s request; everything else stays (the password is stored salted-hashed, the login is still rate-limited with a non-blocking Retry-After backoff, cookies are HttpOnly + SameSite=Strict, the destructive/OTA/RBAC routes still need superadmin) and the board prints a loud warning on the serial console while the default password is in use; change it in Settings -\u003e Security (the card asks for the current password). Two lockout/speed defects are fixed with it: a login from an address that already owns a session now REPLACES its own session instead of filling the 6-slot table and locking everybody out (\"Too many active sessions\"), and the Settings -\u003e Network \"Test connectivity\" card no longer blocks the single httpd task for 15.2 s - getaddrinfo() had no timeout, so the resolve now runs on its own task with a 2.5 s budget (the answer carries resolve.timeout) and the reachability probes use a 300 ms budget; the card answers in 1-3.5 s. FIXED (operator report: \"firmware load version is not working\" - Settings -\u003e Firmware -\u003e \"Load versions\" answered \"load failed\"): the feature was broken in FOUR independent ways and all four had to be fixed. (1) The shell\u0027s CSP had no connect-src, so default-src \u0027self\u0027 also governed fetch() and the browser REFUSED the request to the release list (\"Refused to connect because it violates the document\u0027s Content Security Policy\"); the policy is not removed - it now names the one cross-origin host the list comes from: connect-src \u0027self\u0027 https://raw.githubusercontent.com. (2) The device-side manifest reader stopped at 16 KB while the published manifest is 21,730 bytes - the JSON was cut in half, the parse failed and the anti-downgrade guard answered \"manifest unreadable - auto-update skipped (fail-closed)\", i.e. the AUTOMATIC updater could never install anything again; the read budget is now 64 KB and the verdict carries the byte count it read (0 B = network failure, 16640 B = truncation). (3) The newest release was never preselected: the picker compared the RENDERED option text (\"GAS BURNER v2.4.33 - 2026-12-08 00:00\") with the manifest\u0027s plain \"2.4.33\"; the version now travels as a data-ver attribute and is compared by value. (4) There was NO /setOta form at all - the OTA URL input sat in no form while four hooks looked it up through form[data-post=\"/setOta\"], so the picked version was never written into the field and the flash buttons had no target; the field now lives in a real form (which also lets the operator persist the URL), the listing panel shows the TARGET URL, and one shared helper mirrors the selection everywhere. Two smaller defects surfaced while proving the fix: the LOGIN page had the same CSP gap for its inline script (the \"keep me logged in\" restore never ran) and the configured OTA URL was missing from the config island (the Firmware card always rendered an empty field while the board was in fact pinned to the 2.4.15 default). A blank OTA URL and the masked ******** sentinel both mean \"keep\" now. The credential path was audited again (five real defects): the stored salted hash (s1$\u003csalt\u003e$\u003chex\u003e = 100 chars) was truncated to 64 by the config cap table on every load and save, so the console credential at rest matched NOTHING (the Security card refused the right password and the boot migration could not repair it) - the cap is 128 for the hashed form now (the plaintext limit stays 64 where the password enters), a board whose credential was already truncated takes the intact hash back from the console ACCOUNT ROW at boot, and if neither side is intact the board resets itself to the documented admin/admin and says so loudly; a blank \"New password\" CLEARED the credential instead of keeping it - blank now means keep; an empty stored secret used to match an empty login (no password at all was accepted) - it never matches now; the CLI refuses set httppass \"\" (and a quoted empty value) instead of storing the quote characters; and the boot-time migration to the salted-hash form is back (without it a fresh board would keep admin in PLAINTEXT in config.json). A build-system defect found by the live bench is fixed too: an edit to the shell asset did not refresh the embedded gzip file (CMake re-configures on index.html now), so a UI change could silently not ship. No endpoint, field name, command or MQTT topic removed; /status still has 68 top-level keys; /island.js is additive."
+                     },
+                     {
+                         "version":  "2.4.32",
+                         "appName":  "GAS BURNER",
+                         "bin":  "GAS_BURNER_IDF_V1R1_v2.4.32.bin",
+                         "url":  "https://raw.githubusercontent.com/oneagistech/distribution/main/GAS_BURNER_IDF_V1R1/GAS_BURNER_IDF_V1R1_v2.4.32.bin",
+                         "sha256":  "2542B909518F1763C05CEE7BCE67445FCEAEBE5B31F9B0EF1440E460D55372C4",
+                         "publishedAt":  "2026-12-08T00:00:00Z",
+                         "notes":  "2.4.32 - all 75 findings of the dedicated security audit fixed. The two P0s: the MQTT control plane defaults to read-only (viewer channel role, explicit gates on the previously-ungated control/set|command, cmd/request and cfg/desired planes, the channel can never write credentials or its own role, and the role is clamped to viewer on a passwordless public broker); and factory credentials are gone (a board still on the public admin/admin or legacy burner password gets a per-device random one at boot, printed on the serial console; the provisioning AP ships off and never arms open - a random WPA2 password is generated; the seeded operator/engineer/auditor accounts ship disabled). The page island escapes the script context at one choke point and applies the same secret masking as /api/v1/config - the stored-XSS breakout proven on 2.4.31 is dead, and wifiJson/backupAccessKey/webhook/otaUrl are masked below supervisor too. Credentials move to salted SHA-256 at rest (user rows, console password, the 30-day remember token); password changes require the current password and sign every browser out; login gets per-source exponential backoff and rejects cross-site POSTs; the session table no longer evicts other users\u0027 live sessions; secret values are redacted from every log line. OTA is https-only with per-hop redirect scheme re-validation, the manifest is fail-closed and its sha256 is verified over the streamed image before the boot slot moves, and app rollback is now actually enabled (CONFIG_BOOTLOADER_APP_ROLLBACK_ENABLE - the 15 s mark-valid code existed but the bootloader option was never set). DoS guards: JSON nesting capped at 32 before cJSON parses (the ~150-level recursion smashed the 24 kB httpd stack), MQTT reassembly capped at 8 kB, the CLI string cap table applies on the web path, log lines strip control characters, request-body drains are bounded. Defaults change: the telemetry stream ships off, S3 backups are https-only and carry a sanitized config (credential fields removed), the webhook sink refuses http to public hosts, time/tz fallbacks are TLS-only with charset-validated zone names. Tier changes: /setOta and /setTime are superadmin (the 2.4.31 note that /setOta was already superadmin was doc-vs-code drift - the fix had landed on the CLI only), CLI wifi scan is control, set mqttrole is superadmin. The outbound MQTT publish buffer floor is 8 kB (2 kB silently dropped full snapshots). The live bench run also caught two of our own regressions before shipping: the login backoff enforced its wait with a blocking delay on the single httpd task (now refused non-blocking with Retry-After, so a guesser cannot freeze the web UI), and the new TLS-only time fallback indexed a 2-entry URL array with i\u003c3, which panic-rebooted the board whenever both HTTPS time sources were unreachable. No endpoint, field name, command or MQTT topic removed; /status still has 68 top-level keys."
+                     },
+                     {
+                         "version":  "2.4.31",
+                         "appName":  "GAS BURNER",
+                         "bin":  "GAS_BURNER_IDF_V1R1_v2.4.31.bin",
+                         "url":  "https://raw.githubusercontent.com/oneagistech/distribution/main/GAS_BURNER_IDF_V1R1/GAS_BURNER_IDF_V1R1_v2.4.31.bin",
+                         "sha256":  "9304138AA59AC0170C01A34FB2874DA51E83273CA10316F9E91A7E2D51CD7384",
+                         "publishedAt":  "2026-12-07T00:06:48Z",
+                         "notes":  "2.4.31 - full function audit fixed: the main loop can no longer hang on network I/O (HTTP time fallback + tz-detect + auto-OTA moved to worker tasks; root cause proven by coredump: main starved the watchdog inside a hung TLS handshake), the safety latch is mutex-clean end to end, OTA cannot self-downgrade or brick (manifest version compare, no URL rewrite-back, one global OTA mutex, MQTT size-mismatch abort, rollback slot validation, POST /otaStart now answers 202 and flashes on a worker), MQTT inbound frames up to 8 kB, control/gpio|stream|rules and firmware/* RBAC-gated, rule THENs run as supervisor, the documented wifi add|del|on|off|clear|test commands exist, the web UI escape function really escapes (351 sinks were raw), cookies carry SameSite=Strict, /api/v1/config masks the three secrets below supervisor with a ******** sentinel the save treats as keep, garbage set values are rejected, SD operations refuse to race a running backup. No endpoint, command, MQTT topic or /status key removed; /status still has 68 top-level keys."
+                     },
+                     {
+                         "version":  "2.4.30",
+                         "appName":  "GAS BURNER",
+                         "bin":  "GAS_BURNER_IDF_V1R1_v2.4.30.bin",
+                         "url":  "https://raw.githubusercontent.com/oneagistech/distribution/main/GAS_BURNER_IDF_V1R1/GAS_BURNER_IDF_V1R1_v2.4.30.bin",
+                         "sha256":  "B955BBEF901D135C302C10FC25E4500AA04D4A4FAA26927F6B2331169CD521F1",
+                         "publishedAt":  "2026-12-06T08:43:22Z",
+                         "notes":  "One thermostat: the Minimum Temperature / Maximum Temperature rules and the AUTO heat band were two separate stores, so setting 70 / 80 in the rules left the band - and the graph, which draws the band - at 36 / 39. They are mirrored now. Every rule-table change (rule editor, wizard, pack install, POST /setRules, MQTT control/rules) adopts the rule values into heatOnBelow / heatOffAbove, moving the graph lines, the Details chips, the dashboard, the All-in-One RANGE rows, the Settings -\u003e Thermostat card, the pack generator and the real AUTO control together; and saving the Thermostat card or running set heatOnBelow / set heatOffAbove writes the values back into those two rules. Only the rule\u0027s value and its generated description are touched - source, compare, action, enable flag and a description the operator wrote are kept. A board that already holds 70 / 80 in its rules adopts them once on the next boot, so an existing mismatch heals without retyping. The same 0..99 clamp and positive-width hysteresis apply, AUTO is never switched by the sync, and an unchanged save is a no-op (no rules revision bump, no flash write). Same endpoints, same field names, same commands and MQTT topics; /status still has 68 top-level keys."
+                     },
+                     {
+                         "version":  "2.4.29",
+                         "appName":  "GAS BURNER",
+                         "bin":  "GAS_BURNER_IDF_V1R1_v2.4.29.bin",
+                         "url":  "https://raw.githubusercontent.com/oneagistech/distribution/main/GAS_BURNER_IDF_V1R1/GAS_BURNER_IDF_V1R1_v2.4.29.bin",
+                         "sha256":  "AAFB5B1B041A16F3BC967A6960FB563C17B8897966C325A91615A659977E27F6",
+                         "publishedAt":  "2026-12-06T06:18:59Z",
+                         "notes":  "The graph thresholds now come from the device: Minimum Temperature, Maximum Temperature and the over-temperature trip are read live from /status (falling back to /historyData only when absent), and the heat band can be edited in Settings -\u003e Thermostat, which posts only the two temperature fields so AUTO is never touched; the Call for heat / Comfort reached rules are renamed once, keeping their conditions and any description the operator wrote. mDNS is repaired end to end: the W5500 no longer drops multicast at the MAC level (the netif is created before the driver is attached, so lwIP\u0027s multicast join never reached the chip), and burner.local now answers with every live IPv4 address the board has - Ethernet first, de-duplicated, link-local skipped - instead of a single address that could belong to the other link. An Ethernet disconnect or stop, and a Wi-Fi disconnect, republish the name on the next main-loop tick, so a dead address leaves the answer immediately; each alias is added exactly once, replaced only when its address set changes, and removed when it leaves the configuration (a duplicate such as burner,burner is collapsed). Settings -\u003e mDNS -\u003e Live responder prints the address beside each alias, and GET /api/v1/network exposes it as mdns.aliasIp. One honest limit: some routers do not pass multicast between Wi-Fi and wired ports, so a wired board cannot be resolved by name from such a Wi-Fi client - the Network card shows the IP to use instead. Same endpoints, same field names, same commands and MQTT topics; /status still has 68 top-level keys."
+                     },
+                     {
+                         "version":  "2.4.27",
+                         "appName":  "GAS BURNER",
+                         "bin":  "GAS_BURNER_IDF_V1R1_v2.4.27.bin",
+                         "url":  "https://raw.githubusercontent.com/oneagistech/distribution/main/GAS_BURNER_IDF_V1R1/GAS_BURNER_IDF_V1R1_v2.4.27.bin",
+                         "sha256":  "361E55F1FFE06575FDEBE17898D0AF872922A0B11B71CA699D39562E957B463B",
+                         "publishedAt":  "2026-12-01T19:36:05Z",
+                         "notes":  "The backup defaults change: the TF card destination is ON, the schedule is ON and actually fires (DAILY at 03:00 local - the old default was every 0 minutes, i.e. manual only, so the device never wrote an archive on its own), the newest 30 archives are kept and anything older than 365 days is purged. The storage allowance stays unlimited. A device that was already configured adopts the new values once, on its next boot (cfgVer 3 -\u003e 4): a number the operator changed is kept, while the two switches (schedule on/off, card destination on/off) follow the new factory setting. The device also repairs its own storage now: the first failed write triggers a background repair (garbage collector, then a write-and-rename probe, then the IDF consistency check only if the flash still refuses writes), a log file that can no longer be appended to is started again from scratch, the configuration and the history are written fresh to a staging file first, and the console verbs storage repair and storage gc run the repairs by hand. Same endpoints, same field names, same commands and MQTT topics, /status still has 68 top-level keys."
+                     },
+                     {
+                         "version":  "2.4.26",
+                         "appName":  "GAS BURNER",
+                         "bin":  "GAS_BURNER_IDF_V1R1_v2.4.26.bin",
+                         "url":  "https://raw.githubusercontent.com/oneagistech/distribution/main/GAS_BURNER_IDF_V1R1/GAS_BURNER_IDF_V1R1_v2.4.26.bin",
+                         "sha256":  "F4501267B56CE4C5A7BD5B0FA54F13F68E6489DF1E5A82E25BBF1DA0C3A22A7F",
+                         "publishedAt":  "2026-12-01T00:43:26Z",
+                         "notes":  "The four destructive Settings actions really run now: Delete all logs, Delete sensor data, Delete all user data and FACTORY RESET. The page used to send them as a GET whenever a POST carried no fields (an empty body is falsy in JavaScript), and the device only answers those four routes with POST - 405 Method Not Allowed, nothing deleted or formatted; the method is now explicit. The same fix repairs /locationRefresh, /register, /otaRollback and /otaStart. The mDNS configuration has its own Settings card with the primary hostname and the aliases as a CRUD list (one row per name, Edit / Delete / Add alias, four at most) instead of one buried \"Aliases (CSV)\" text box. Same endpoints, same field names, same commands and MQTT topics, /status still has 68 top-level keys."
+                     },
+                     {
+                         "version":  "2.4.25",
+                         "appName":  "GAS BURNER",
+                         "bin":  "GAS_BURNER_IDF_V1R1_v2.4.25.bin",
+                         "url":  "https://raw.githubusercontent.com/oneagistech/distribution/main/GAS_BURNER_IDF_V1R1/GAS_BURNER_IDF_V1R1_v2.4.25.bin",
+                         "sha256":  "E3B40F123F2C6EE174F01908698E927CB288D6476D3040502D6D5B43619E650A",
+                         "publishedAt":  "2026-11-30T14:07:33Z",
+                         "notes":  "The All-in-One panel scrolls again - with the mouse wheel and with a finger - from anywhere on it (over a row, over a section header, over the little grip box, over the panel title bar); the panel still sizes itself to the screen, so nothing has to be dragged, sized or pinned. Every rule now describes its own value: the best-practice rules are re-written with the value they carry now (change 60 to 90 and the sentence says 90), a rule of the operator\u0027s own is described by its own source, comparison, value and action, the operator\u0027s own words are kept as a note, and the refreshed text is written back to the device so the page, the app and the API agree. The rule list keeps its serial numbers - editing a rule no longer moves it to the bottom. Same endpoints, same field names, same commands and MQTT topics, /status still has 68 top-level keys."
+                     },
+                     {
+                         "version":  "2.4.24",
+                         "appName":  "GAS BURNER",
+                         "bin":  "GAS_BURNER_IDF_V1R1_v2.4.24.bin",
+                         "url":  "https://raw.githubusercontent.com/oneagistech/distribution/main/GAS_BURNER_IDF_V1R1/GAS_BURNER_IDF_V1R1_v2.4.24.bin",
+                         "sha256":  "0001D3F099120FC5A9F907E1686D717ACE4C613B33AE09009E77764F5FFBC700",
+                         "publishedAt":  "2026-11-30T07:31:14Z",
+                         "notes":  "A Controls card with every operator switch in both layouts; every true ON/OFF control (burner START/STOP, auto heat, output, ignition, LED, timer START/STOP and PAUSE/RESUME) is a live slider synced to the polled status, with the action buttons right-aligned on the card edge; the All in One / Individual cards choice is one toggle slider in the Page view drawer (same place on every page); Grid tiles-per-row is Auto by default (picked from the panel width) with a 1-6 override, and the tiles read horizontally in four container tiers so nothing overflows; a new Device location card saves the operator location (name, longitude, latitude, altitude) with the new POST /setLocation and publishes it beside the internet fix; and the All-in-One panel sizes itself to the screen (auto height, auto section layout) so no manual adjustment is needed."
+                     },
+                     {
+                         "version":  "2.4.23",
+                         "appName":  "GAS BURNER",
+                         "bin":  "GAS_BURNER_IDF_V1R1_v2.4.23.bin",
+                         "url":  "https://raw.githubusercontent.com/oneagistech/distribution/main/GAS_BURNER_IDF_V1R1/GAS_BURNER_IDF_V1R1_v2.4.23.bin",
+                         "sha256":  "AF2969EEB57576138A0B99597C8D4397770DFA9DB83477EA40FEE33EEA80579E",
+                         "publishedAt":  "2026-11-29T15:38:06Z",
+                         "notes":  "Every section of the All-in-One panel is now resizable on its own, like an individual card: a corner grip per section sets its height and snaps it to full width, a double-click resets that one section, and every size is remembered per section (Reset section sizes in the Resize menu)."
+                     },
+                     {
+                         "version":  "2.4.22",
+                         "appName":  "GAS BURNER",
+                         "bin":  "GAS_BURNER_IDF_V1R1_v2.4.22.bin",
+                         "url":  "https://raw.githubusercontent.com/oneagistech/distribution/main/GAS_BURNER_IDF_V1R1/GAS_BURNER_IDF_V1R1_v2.4.22.bin",
+                         "sha256":  "802A7C324685327B2C98EC677F91E05578B9DB8D17CADFAA565F8B2D525FD639",
+                         "publishedAt":  "2026-11-29T11:44:23Z",
+                         "notes":  "All-in-One panel rebuilt: one coloured section per card (19), every fact in one aligned row (icon | label + description | live value | buttons), three views (Compact/Detailed/Grid) and a resize grip (width+height, presets, remembered)."
+                     },
+                     {
+                         "version":  "2.4.21",
+                         "appName":  "GAS BURNER",
+                         "bin":  "GAS_BURNER_IDF_V1R1_v2.4.21.bin",
+                         "url":  "https://raw.githubusercontent.com/oneagistech/distribution/main/GAS_BURNER_IDF_V1R1/GAS_BURNER_IDF_V1R1_v2.4.21.bin",
+                         "sha256":  "4B83A322AC99B0B8B546B0762A81072649C05A7DF65E9A892BE307434D919151",
+                         "publishedAt":  "2026-11-29T23:00:00Z",
+                         "notes":  "All junk chars fixed; header+menu on Terminal/Logs; capabilities panel with copy buttons; no scroller/overflow."
+                     },
+                     {
+                         "version":  "2.4.20",
+                         "appName":  "GAS BURNER",
+                         "bin":  "GAS_BURNER_IDF_V1R1_v2.4.20.bin",
+                         "url":  "https://raw.githubusercontent.com/oneagistech/distribution/main/GAS_BURNER_IDF_V1R1/GAS_BURNER_IDF_V1R1_v2.4.20.bin",
+                         "sha256":  "DE1D11B1C4A68CFB4A9F98C9A0EF0DA819B7193A51BAEBAD71E6A7A77FC832EE",
+                         "publishedAt":  "2026-11-29T20:00:00Z",
+                         "notes":  "Auto-check full scheduler: daily/weekdays/weekly/monthly/yearly/interval, weekday+time selectable, default monthly day-1 00:00."
+                     },
+                     {
+                         "version":  "2.4.19",
+                         "appName":  "GAS BURNER",
+                         "bin":  "GAS_BURNER_IDF_V1R1_v2.4.19.bin",
+                         "url":  "https://raw.githubusercontent.com/oneagistech/distribution/main/GAS_BURNER_IDF_V1R1/GAS_BURNER_IDF_V1R1_v2.4.19.bin",
+                         "sha256":  "5A06C75498EB2E37981B3C3DF3C7D110654C668F2D47D69AF9A59857743FA935",
+                         "publishedAt":  "2026-11-29T18:00:00Z",
+                         "notes":  "Notify + sound on firmware availability (fwVerLoad checks newer version)."
+                     },
+                     {
+                         "version":  "2.4.18",
+                         "appName":  "GAS BURNER",
+                         "bin":  "GAS_BURNER_IDF_V1R1_v2.4.18.bin",
+                         "url":  "https://raw.githubusercontent.com/oneagistech/distribution/main/GAS_BURNER_IDF_V1R1/GAS_BURNER_IDF_V1R1_v2.4.18.bin",
+                         "sha256":  "6b4a18715c5c8831c0b2858b859a4e09e932297cbba8a748f11b9ffeab13f9d4",
+                         "publishedAt":  "2026-11-29T16:00:00Z",
+                         "notes":  "Full OTA e2e: tabbed sources (listing/custom URL/local file/config), version picker with details, rollback."
+                     },
+                     {
+                         "version":  "2.4.17",
+                         "appName":  "GAS BURNER",
+                         "bin":  "GAS_BURNER_IDF_V1R1_v2.4.17.bin",
+                         "url":  "https://raw.githubusercontent.com/oneagistech/distribution/main/GAS_BURNER_IDF_V1R1/GAS_BURNER_IDF_V1R1_v2.4.17.bin",
+                         "sha256":  "88abd3899ce4e01eca363671beda36a4a0dc6fcb9e76397cfc96f7f9dd84e1e3",
+                         "publishedAt":  "2026-11-29T12:00:00Z",
+                         "notes":  "All mojibake (junk characters) removed from the web UI."
+                     },
+                     {
+                         "version":  "2.4.16",
+                         "appName":  "GAS BURNER",
+                         "bin":  "GAS_BURNER_IDF_V1R1_v2.4.16.bin",
+                         "url":  "https://raw.githubusercontent.com/oneagistech/distribution/main/GAS_BURNER_IDF_V1R1/GAS_BURNER_IDF_V1R1_v2.4.16.bin",
+                         "sha256":  "c5f1904e9e5a77cc62d990b0d75b5ad5139839f9af6a77693ba6315fe69d1140",
+                         "publishedAt":  "2026-11-29T10:00:00Z",
+                         "notes":  "OTA version lister fixed: onclick trigger, details card shows notes + SHA-256, no overflow."
+                     },
+                     {
+                         "version":  "2.4.15",
+                         "appName":  "GAS BURNER",
+                         "bin":  "GAS_BURNER_IDF_V1R1_v2.4.15.bin",
+                         "url":  "https://raw.githubusercontent.com/oneagistech/distribution/main/GAS_BURNER_IDF_V1R1/GAS_BURNER_IDF_V1R1_v2.4.15.bin",
+                         "sha256":  "50a6d986c117e1f1d6e3a6274254be5adeccbbd4633f29ee85a3068f1e026d17",
+                         "publishedAt":  "2026-11-29T08:00:00Z",
+                         "notes":  "OTA version switching from Settings; distribution repo pre-defined as default OTA URL."
+                     },
+                     {
+                         "version":  "2.4.14",
+                         "appName":  "GAS BURNER",
+                         "bin":  "GAS_BURNER_IDF_V1R1_v2.4.14.bin",
+                         "url":  "https://raw.githubusercontent.com/oneagistech/distribution/main/GAS_BURNER_IDF_V1R1/GAS_BURNER_IDF_V1R1_v2.4.14.bin",
+                         "sha256":  "03c54b8ff3a20279519794e4eec55315164eb041696111e1925584bd2038353e",
+                         "publishedAt":  "2026-11-28T12:00:00Z",
+                         "notes":  "Pinned full-bleed page toolbar; menu before header; uniform header height; horizontal animated rule chain; no gap between app bar and button panel."
+                     }
+                 ]
 }
