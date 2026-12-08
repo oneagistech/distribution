@@ -1,9 +1,17 @@
-﻿{
+{
   "project": "GAS_BURNER_IDF_V1R1",
   "appName": "GAS BURNER",
-  "latest": "2.4.31",
+  "latest": "2.4.32",
   "versions": [
     {
+      "version": "2.4.32",
+      "appName": "GAS BURNER",
+      "bin": "GAS_BURNER_IDF_V1R1_v2.4.32.bin",
+      "url": "https://raw.githubusercontent.com/oneagistech/distribution/main/GAS_BURNER_IDF_V1R1/GAS_BURNER_IDF_V1R1_v2.4.32.bin",
+      "sha256": "2542B909518F1763C05CEE7BCE67445FCEAEBE5B31F9B0EF1440E460D55372C4",
+      "publishedAt": "2026-12-08T00:00:00Z",
+      "notes": "2.4.32 - all 75 findings of the dedicated security audit fixed. The two P0s: the MQTT control plane defaults to read-only (viewer channel role, explicit gates on the previously-ungated control/set|command, cmd/request and cfg/desired planes, the channel can never write credentials or its own role, and the role is clamped to viewer on a passwordless public broker); and factory credentials are gone (a board still on the public admin/admin or legacy burner password gets a per-device random one at boot, printed on the serial console; the provisioning AP ships off and never arms open - a random WPA2 password is generated; the seeded operator/engineer/auditor accounts ship disabled). The page island escapes the script context at one choke point and applies the same secret masking as /api/v1/config - the stored-XSS breakout proven on 2.4.31 is dead, and wifiJson/backupAccessKey/webhook/otaUrl are masked below supervisor too. Credentials move to salted SHA-256 at rest (user rows, console password, the 30-day remember token); password changes require the current password and sign every browser out; login gets per-source exponential backoff and rejects cross-site POSTs; the session table no longer evicts other users' live sessions; secret values are redacted from every log line. OTA is https-only with per-hop redirect scheme re-validation, the manifest is fail-closed and its sha256 is verified over the streamed image before the boot slot moves, and app rollback is now actually enabled (CONFIG_BOOTLOADER_APP_ROLLBACK_ENABLE - the 15 s mark-valid code existed but the bootloader option was never set). DoS guards: JSON nesting capped at 32 before cJSON parses (the ~150-level recursion smashed the 24 kB httpd stack), MQTT reassembly capped at 8 kB, the CLI string cap table applies on the web path, log lines strip control characters, request-body drains are bounded. Defaults change: the telemetry stream ships off, S3 backups are https-only and carry a sanitized config (credential fields removed), the webhook sink refuses http to public hosts, time/tz fallbacks are TLS-only with charset-validated zone names. Tier changes: /setOta and /setTime are superadmin (the 2.4.31 note that /setOta was already superadmin was doc-vs-code drift - the fix had landed on the CLI only), CLI wifi scan is control, set mqttrole is superadmin. The outbound MQTT publish buffer floor is 8 kB (2 kB silently dropped full snapshots). No endpoint, field name, command or MQTT topic removed; /status still has 68 top-level keys."
+  },  {
       "version": "2.4.31",
       "appName": "GAS BURNER",
       "bin": "GAS_BURNER_IDF_V1R1_v2.4.31.bin",
