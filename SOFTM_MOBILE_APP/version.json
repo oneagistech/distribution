@@ -1,26 +1,26 @@
 {
-    "version":  "1.47.0",
-    "buildNumber":  65,
-    "apkUrl":  "https://github.com/oneagistech/distribution/releases/download/SOFTM_MOBILE_APP-v1.47.0%2B65/SOFTM-1.47.0+65-arm64-v8a.apk",
-    "sha256":  "0d10a61e3f3f974cb8ec1fdbaf898d044f3781a8da44894864967d1adee37846",
+    "version":  "1.49.0",
+    "buildNumber":  67,
+    "apkUrl":  "https://github.com/oneagistech/distribution/releases/download/SOFTM_MOBILE_APP-v1.49.0%2B67/SOFTM-1.49.0+67-arm64-v8a.apk",
+    "sha256":  "37716ffc4c8845a7fdc4fa0a40a66ded018d996b07d28f234381344839fb1ef9",
     "packages":  {
                      "arm64-v8a":  {
-                                       "file":  "SOFTM-1.47.0+65-arm64-v8a.apk",
-                                       "sha256":  "0d10a61e3f3f974cb8ec1fdbaf898d044f3781a8da44894864967d1adee37846",
-                                       "url":  "https://github.com/oneagistech/distribution/releases/download/SOFTM_MOBILE_APP-v1.47.0%2B65/SOFTM-1.47.0+65-arm64-v8a.apk"
+                                       "file":  "SOFTM-1.49.0+67-arm64-v8a.apk",
+                                       "sha256":  "37716ffc4c8845a7fdc4fa0a40a66ded018d996b07d28f234381344839fb1ef9",
+                                       "url":  "https://github.com/oneagistech/distribution/releases/download/SOFTM_MOBILE_APP-v1.49.0%2B67/SOFTM-1.49.0+67-arm64-v8a.apk"
                                    },
                      "armeabi-v7a":  {
-                                         "file":  "SOFTM-1.47.0+65-armeabi-v7a.apk",
-                                         "sha256":  "cd9484976d2c95b39c0937f994cf7efdc4549516de5fe350d98c276c785546a6",
-                                         "url":  "https://github.com/oneagistech/distribution/releases/download/SOFTM_MOBILE_APP-v1.47.0%2B65/SOFTM-1.47.0+65-armeabi-v7a.apk"
+                                         "file":  "SOFTM-1.49.0+67-armeabi-v7a.apk",
+                                         "sha256":  "d1e92ed1918c877c904849b66dc917f6d373a56e2fef0eff5c65ff2b9f02b616",
+                                         "url":  "https://github.com/oneagistech/distribution/releases/download/SOFTM_MOBILE_APP-v1.49.0%2B67/SOFTM-1.49.0+67-armeabi-v7a.apk"
                                      },
                      "x86_64":  {
-                                    "file":  "SOFTM-1.47.0+65-x86_64.apk",
-                                    "sha256":  "95f9d5b8742d7b625bb7ce5aa60b07bf008ac52aba917fc93f3e6bfb805d9a07",
-                                    "url":  "https://github.com/oneagistech/distribution/releases/download/SOFTM_MOBILE_APP-v1.47.0%2B65/SOFTM-1.47.0+65-x86_64.apk"
+                                    "file":  "SOFTM-1.49.0+67-x86_64.apk",
+                                    "sha256":  "901ddb0ffe410419cb12aac0792d3c1bf1b59be8a801e5835775a24d02814cd4",
+                                    "url":  "https://github.com/oneagistech/distribution/releases/download/SOFTM_MOBILE_APP-v1.49.0%2B67/SOFTM-1.49.0+67-x86_64.apk"
                                 }
                  },
-    "notes":  "SOFTM 1.47.0 (build 65): one auto-detecting sign-in field (email/username/mobile with live Detected helper), 3-step signup wizard with per-step validation and auto-suggested username, TOTP two-factor authentication with a 20-sign-in reminder/counter/auto-disable policy, desktop and web shell parity, and a sign-in card centered on every viewport.",
+    "notes":  "SOFTM 1.49.0 (build 67): direct UHF RFID reading on the Chainway C5 handheld inside the Jewellery Scan tag screen - connect/status, start-stop inventory, physical trigger toggle, auto-calibrate power ladder (lowest working dBm reported in a banner), manual 1-33 dBm slider, per-tag EPC+RSSI with session dedupe, bound EPC opens the asset card; plus the full Jewellery Shop module (assets, inward/outward, stock, GST billing, audit, parties, dashboard), camera QR decode, NFC UID and manual SKU lookup. Includes the 1.48.0 Jewellery module release.",
     "mandatory":  false,
-    "publishedAt":  "2026-12-17T08:20:42Z"
+    "publishedAt":  "2026-12-19T12:37:30Z"
 }
