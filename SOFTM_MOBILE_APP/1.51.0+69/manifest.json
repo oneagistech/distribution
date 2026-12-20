@@ -1,0 +1,34 @@
+{
+    "schemaVersion": 2,
+    "project": "SOFTM_MOBILE_APP",
+    "version": "1.51.0",
+    "build": 69,
+    "commit": "0f93d9d",
+    "builtAt": "2026-12-20T00:00:00Z",
+    "sourceIncluded": false,
+    "secretsIncluded": false,
+    "package": {
+        "file": "SOFTM-1.51.0+69-arm64-v8a.apk",
+        "format": "apk",
+        "sha256": "ce744725c1dca779e4337630890921058764827df02112bc48dd0cbf9399d9d9"
+    },
+    "packages": {
+        "arm64-v8a": {
+            "file": "SOFTM-1.51.0+69-arm64-v8a.apk",
+            "sha256": "ce744725c1dca779e4337630890921058764827df02112bc48dd0cbf9399d9d9",
+            "url": "https://github.com/oneagistech/distribution/releases/download/SOFTM_MOBILE_APP-v1.51.0%2B69/SOFTM-1.51.0+69-arm64-v8a.apk"
+        },
+        "armeabi-v7a": {
+            "file": "SOFTM-1.51.0+69-armeabi-v7a.apk",
+            "sha256": "645ec9e89fd2a0aa9aa59348c431689ba569c2c30960188d3ceb2ed6dda93346",
+            "url": "https://github.com/oneagistech/distribution/releases/download/SOFTM_MOBILE_APP-v1.51.0%2B69/SOFTM-1.51.0+69-armeabi-v7a.apk"
+        },
+        "x86_64": {
+            "file": "SOFTM-1.51.0+69-x86_64.apk",
+            "sha256": "3e4514508a8261487d9d9c7f08075c9d807edfe3a69943874d2894c6b8e56580",
+            "url": "https://github.com/oneagistech/distribution/releases/download/SOFTM_MOBILE_APP-v1.51.0%2B69/SOFTM-1.51.0+69-x86_64.apk"
+        }
+    },
+    "release": "SOFTM_MOBILE_APP-v1.51.0+69",
+    "downloadUrl": "https://github.com/oneagistech/distribution/releases/download/SOFTM_MOBILE_APP-v1.51.0%2B69/SOFTM-1.51.0+69-arm64-v8a.apk"
+}

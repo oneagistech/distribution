@@ -1,26 +1,26 @@
 {
-    "version":  "1.50.0",
-    "buildNumber":  68,
-    "apkUrl":  "https://github.com/oneagistech/distribution/releases/download/SOFTM_MOBILE_APP-v1.50.0%2B68/SOFTM-1.50.0+68-arm64-v8a.apk",
-    "sha256":  "23c57c6398811a2163b360fa7d843e07ce34426ed6fb495d620eacad2fb1e628",
+    "version":  "1.51.0",
+    "buildNumber":  69,
+    "apkUrl":  "https://github.com/oneagistech/distribution/releases/download/SOFTM_MOBILE_APP-v1.51.0%2B69/SOFTM-1.51.0+69-arm64-v8a.apk",
+    "sha256":  "ce744725c1dca779e4337630890921058764827df02112bc48dd0cbf9399d9d9",
     "packages":  {
                      "arm64-v8a":  {
-                                       "file":  "SOFTM-1.50.0+68-arm64-v8a.apk",
-                                       "sha256":  "23c57c6398811a2163b360fa7d843e07ce34426ed6fb495d620eacad2fb1e628",
-                                       "url":  "https://github.com/oneagistech/distribution/releases/download/SOFTM_MOBILE_APP-v1.50.0%2B68/SOFTM-1.50.0+68-arm64-v8a.apk"
+                                       "file":  "SOFTM-1.51.0+69-arm64-v8a.apk",
+                                       "sha256":  "ce744725c1dca779e4337630890921058764827df02112bc48dd0cbf9399d9d9",
+                                       "url":  "https://github.com/oneagistech/distribution/releases/download/SOFTM_MOBILE_APP-v1.51.0%2B69/SOFTM-1.51.0+69-arm64-v8a.apk"
                                    },
                      "armeabi-v7a":  {
-                                         "file":  "SOFTM-1.50.0+68-armeabi-v7a.apk",
-                                         "sha256":  "bf23bcd53b66aef61783a0c6a7ef0b83b44e687f5c5255a4062cc94e6de0ebb3",
-                                         "url":  "https://github.com/oneagistech/distribution/releases/download/SOFTM_MOBILE_APP-v1.50.0%2B68/SOFTM-1.50.0+68-armeabi-v7a.apk"
+                                         "file":  "SOFTM-1.51.0+69-armeabi-v7a.apk",
+                                         "sha256":  "645ec9e89fd2a0aa9aa59348c431689ba569c2c30960188d3ceb2ed6dda93346",
+                                         "url":  "https://github.com/oneagistech/distribution/releases/download/SOFTM_MOBILE_APP-v1.51.0%2B69/SOFTM-1.51.0+69-armeabi-v7a.apk"
                                      },
                      "x86_64":  {
-                                    "file":  "SOFTM-1.50.0+68-x86_64.apk",
-                                    "sha256":  "f2cd4d7895947299a2127fa379d0ea024f24acda034a3b2042caee7807a876b7",
-                                    "url":  "https://github.com/oneagistech/distribution/releases/download/SOFTM_MOBILE_APP-v1.50.0%2B68/SOFTM-1.50.0+68-x86_64.apk"
+                                    "file":  "SOFTM-1.51.0+69-x86_64.apk",
+                                    "sha256":  "3e4514508a8261487d9d9c7f08075c9d807edfe3a69943874d2894c6b8e56580",
+                                    "url":  "https://github.com/oneagistech/distribution/releases/download/SOFTM_MOBILE_APP-v1.51.0%2B69/SOFTM-1.51.0+69-x86_64.apk"
                                 }
                  },
-    "notes":  "SOFTM 1.50.0 (build 68): full design + working audit of the Jewellery Shop module against DESIGN_RULES.md - 24 defects fixed (seed re-seed bug, EPC/NFC/QR uniqueness, audit out-of-scope restore and mid-audit sale protection, discount/paid validation, delete guards, new draft inward/outward deletion with confirmed dialog, 48 dp tap targets including the Stock/Billing/Parties filter chips caught at 40 dp on device, radius rule reconciled to 16, home-shell info button, wrapping primary labels, unclipped error toasts, unified empty states). 8 regression tests added (43 -> 51), all 51 passing.",
+    "notes":  "SOFTM 1.51.0 (build 69): Jewellery Shop selection-first inputs - near-zero manual typing. JwlStepperField (48 dp -/+ taps, accelerating long-press repeat, tap-value precise-entry dialog), JwlPickerField (searchable sheet + New row), JwlQuickChips (48 dp presets), jwlAskText (fixes dialog controller-dispose race). JwlCategoryGrid pre-lists all 13 jewellery types (incl. new Set) as 48 dp icon tiles replacing the Category dropdown; item-detail edit redesigned to a prominent filled Edit item pill. Converted: item form, inward line sheet, bill form/detail, inward/outward forms, shop settings. Tests 51 -> 62, module analyze 0 errors/0 warnings.",
     "mandatory":  false,
-    "publishedAt":  "2026-12-20T09:29:46Z"
+    "publishedAt":  "2026-12-20T12:30:00Z"
 }
