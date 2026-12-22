@@ -3,10 +3,11 @@
 Android UHF RFID encoding app releases. **No source code, no secrets** - only
 signed APKs (GitHub Release assets) and per-version manifests.
 
-Latest: **v0.7.1**
+Latest: **v0.10.3**
 
 | Version | Built | Bytes | SHA-256 |
 |---|---|---|---|
+| [0.10.3](v0.10.3/README.md) | 2026-12-22 | 82034039 | `b3e1391e51c7...` |
 | [0.7.1](v0.7.1/README.md) | 2026-12-22 | 81387865 | `0fc498ac73dc...` |
 | [0.7.0](v0.7.0/README.md) | 2026-12-22 | 81387869 | `818b0f485c94...` |
 
