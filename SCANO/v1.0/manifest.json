@@ -1,0 +1,22 @@
+{
+    "schemaVersion":  1,
+    "project":  "SCANO",
+    "version":  "1.0",
+    "versionCode":  1,
+    "commit":  "41f617cd6084ad0903aa0b3ae932e43105d78f6c",
+    "builtAt":  "2026-12-23T07:58:11Z",
+    "sourceIncluded":  false,
+    "secretsIncluded":  false,
+    "package":  {
+                    "file":  "SCANO-v1.0.apk",
+                    "format":  "apk",
+                    "bytes":  37754054,
+                    "sha256":  "e9ccbb07563e103b7435029392511b4f44069507cfd9a5eb7424a8eb46c505d6",
+                    "applicationId":  "com.example.scano",
+                    "minSdk":  24,
+                    "targetSdk":  36,
+                    "releaseTag":  "SCANO-v1.0",
+                    "download":  "https://github.com/oneagistech/distribution/releases/download/SCANO-v1.0/SCANO-v1.0.apk"
+                },
+    "install":  "adb install -r SCANO-v1.0.apk"
+}
