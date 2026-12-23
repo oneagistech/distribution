@@ -1,0 +1,25 @@
+﻿{
+    "schemaVersion":  1,
+    "project":  "ENCODO",
+    "version":  "0.8.3",
+    "versionCode":  20,
+    "commit":  "41e652622d7390ab78cb3aa422e385b4c5efefe4",
+    "builtAt":  "2026-12-23T10:10:18Z",
+    "sourceIncluded":  false,
+    "secretsIncluded":  false,
+    "package":  {
+                    "file":  "ENCODO-v0.8.3.apk",
+                    "format":  "apk",
+                    "bytes":  81420677,
+                    "sha256":  "c7bd423e365e8acb0a8173d6ff63fdb87a64d2bc9932fb1254c95ca5db9e567f",
+                    "applicationId":  "com.encodo.app",
+                    "minSdk":  26,
+                    "targetSdk":  36,
+                    "releaseTag":  "ENCODO-v0.8.3",
+                    "download":  "https://github.com/oneagistech/distribution/releases/download/ENCODO-v0.8.3/ENCODO-v0.8.3.apk"
+                },
+    "install":  "adb install -r ENCODO-v0.8.3.apk",
+    "buildFixes":  [
+                       "proguard-dontwarn-optional-deps"
+                   ]
+}
