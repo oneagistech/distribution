@@ -12,5 +12,5 @@ Latest: **v1.0**
 Download an APK from the matching release:
 `https://github.com/oneagistech/distribution/releases/tag/SCANO-v<version>`
 
-Scan to install: `qr-code.png` in the release asset / see
+Scan to install: `SCANO-v1.0.apk.qr.png` (release asset) or open
 `https://github.com/oneagistech/distribution/releases/tag/SCANO-v1.0`
