@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "project": "ENCODO_WINDOW",
+  "version": "0.2.0",
+  "versionCode": 2,
+  "commit": "c8927d3d4b1de389ed432df25f8315563018a19c",
+  "builtAt": "2026-12-25T01:52:52Z",
+  "sourceIncluded": false,
+  "secretsIncluded": false,
+  "package": {
+    "file": "ENCODO_WINDOW-v0.2.0-windows-x64.zip",
+    "format": "zip",
+    "platform": "windows-x64",
+    "bytes": 16028394,
+    "sha256": "0a0f8b29adc06f1543e82ed5d098b2d61e6ceaca3d28a2ced7935d1c0cb87b18",
+    "executable": "encodo_app_shell.exe",
+    "releaseTag": "ENCODO_WINDOW-v0.2.0",
+    "download": "https://github.com/oneagistech/distribution/releases/download/ENCODO_WINDOW-v0.2.0/ENCODO_WINDOW-v0.2.0-windows-x64.zip"
+  },
+  "install": "Extract the zip and run ENCODO_WINDOW\\encodo_app_shell.exe",
+  "updatedAt": "2026-12-25T01:52:52Z"
+}
