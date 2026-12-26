@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "project": "ENCODO_WINDOW",
+  "version": "0.3.9",
+  "versionCode": 10,
+  "commit": "8c98c5ae5d7b5eaffe00283bb1073328ac476897",
+  "builtAt": "2026-12-26T17:31:36Z",
+  "sourceIncluded": false,
+  "secretsIncluded": false,
+  "package": {
+    "file": "ENCODO_WINDOW-Setup-v0.3.9-windows-x64.exe",
+    "format": "exe",
+    "installer": "inno-setup",
+    "platform": "windows-x64",
+    "bytes": 13453834,
+    "sha256": "6e106462c82cb64de613f70755974de1b862df332e4f8f3fd18cdae03a6aa41b",
+    "executable": "encodo_app_shell.exe",
+    "minVersion": "10.0",
+    "scope": "per-user",
+    "installDir": "%LOCALAPPDATA%\\Programs\\ENCODO_WINDOW",
+    "releaseTag": "ENCODO_WINDOW-v0.3.9",
+    "download": "https://github.com/oneagistech/distribution/releases/download/ENCODO_WINDOW-v0.3.9/ENCODO_WINDOW-Setup-v0.3.9-windows-x64.exe",
+    "sha256File": "https://github.com/oneagistech/distribution/releases/download/ENCODO_WINDOW-v0.3.9/ENCODO_WINDOW-Setup-v0.3.9-windows-x64.exe.sha256"
+  },
+  "install": "Run ENCODO_WINDOW-Setup-v0.3.9-windows-x64.exe (per-user install, no admin required)",
+  "uninstall": "Windows Settings > Apps > ENCODO > Uninstall"
+}
