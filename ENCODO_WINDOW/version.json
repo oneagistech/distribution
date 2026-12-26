@@ -1,27 +1,27 @@
 {
   "schemaVersion": 1,
   "project": "ENCODO_WINDOW",
-  "version": "0.3.1",
-  "versionCode": 4,
-  "commit": "b8ead51662031e67e98d0eda5cea4ca92dd243d3",
-  "builtAt": "2026-12-25T03:22:41Z",
+  "version": "0.3.5",
+  "versionCode": 8,
+  "commit": "52148aa53f9052230e6db13dca26fd9c74558e0c",
+  "builtAt": "2026-12-26T09:11:13Z",
   "sourceIncluded": false,
   "secretsIncluded": false,
   "package": {
-    "file": "ENCODO_WINDOW-Setup-v0.3.1-windows-x64.exe",
+    "file": "ENCODO_WINDOW-Setup-v0.3.5-windows-x64.exe",
     "format": "exe",
     "installer": "inno-setup",
     "platform": "windows-x64",
-    "bytes": 13180763,
-    "sha256": "1fd11c62b5546eae5c9e66d48ce472b9fd7e7086516410e3ddb234a7e08579b6",
+    "bytes": 13329659,
+    "sha256": "87be8396afcee2363c08b3d074994899eccc2c4199a3f3a18f6cce0756d7612b",
     "executable": "encodo_app_shell.exe",
     "minVersion": "10.0",
     "scope": "per-user",
     "installDir": "%LOCALAPPDATA%\\Programs\\ENCODO_WINDOW",
-    "releaseTag": "ENCODO_WINDOW-v0.3.1",
-    "download": "https://github.com/oneagistech/distribution/releases/download/ENCODO_WINDOW-v0.3.1/ENCODO_WINDOW-Setup-v0.3.1-windows-x64.exe",
-    "sha256File": "https://github.com/oneagistech/distribution/releases/download/ENCODO_WINDOW-v0.3.1/ENCODO_WINDOW-Setup-v0.3.1-windows-x64.exe.sha256"
+    "releaseTag": "ENCODO_WINDOW-v0.3.5",
+    "download": "https://github.com/oneagistech/distribution/releases/download/ENCODO_WINDOW-v0.3.5/ENCODO_WINDOW-Setup-v0.3.5-windows-x64.exe",
+    "sha256File": "https://github.com/oneagistech/distribution/releases/download/ENCODO_WINDOW-v0.3.5/ENCODO_WINDOW-Setup-v0.3.5-windows-x64.exe.sha256"
   },
-  "install": "Run ENCODO_WINDOW-Setup-v0.3.1-windows-x64.exe (per-user install, no admin required)",
+  "install": "Run ENCODO_WINDOW-Setup-v0.3.5-windows-x64.exe (per-user install, no admin required)",
   "uninstall": "Windows Settings > Apps > ENCODO > Uninstall"
 }
