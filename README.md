@@ -12,7 +12,7 @@ holds a manifest.json + README.md.
 - SOFTM_STORE/       (0.18.3, 0.18.4)    -> SOFTM_STORE-v* releases
 - GAS_BURNER_IDF_V1R1/  (firmware 2.4.29)  -> GAS_BURNER_IDF_V1R1_v2.4.29.bin (+ firmware_versions.json)
 - SCANO/  (1.0)  -> SCANO-v1.0 release
-- ENCODO_WINDOW/  (0.3.0 installer; earlier 0.2.0 zip)  -> ENCODO_WINDOW-v0.3.0 release (Windows x64 installer)
+- ENCODO_WINDOW/  (0.3.6 installer; earlier 0.3.5, 0.3.1, 0.3.0 installers, 0.2.0 zip)  -> ENCODO_WINDOW-v0.3.6 release (Windows x64 installer)
 
 ## Convention
 
