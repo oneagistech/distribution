@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "project": "ENCODO_WINDOW",
+  "version": "0.4.3",
+  "versionCode": 11,
+  "commit": "6b6c1465f7255e38cd6f2e0f874df423aac46750",
+  "builtAt": "2026-12-30T08:12:31Z",
+  "sourceIncluded": false,
+  "secretsIncluded": false,
+  "notes": [
+    "Universal Back navigation in every module app bar (rail switches, Dashboard quick actions, card/row drill-downs and nested hops unwind in reverse)",
+    "New Reports module with 7 live report types, 10 built-in editable/cloneable templates, custom template CRUD and 3-step New template wizard",
+    "Live report preview with search and row limit; export to PDF, Excel (.xlsx), CSV or TXT",
+    "All 8 navigation rail destinations stay visible at 125% Windows scaling",
+    "Includes v0.4.2 in-app updates, UI polish and rebuilt Data & Sources preview panel, v0.4.1 Dashboard/compact listings/full-page settings and v0.4.0 QC full-memory/tag reset + Encode consolidation"
+  ],
+  "package": {
+    "file": "ENCODO_WINDOW-Setup-v0.4.3-windows-x64.exe",
+    "format": "exe",
+    "installer": "inno-setup",
+    "platform": "windows-x64",
+    "bytes": 13614388,
+    "sha256": "04fbf2c739ab6e08af62d78a0e09c2929056e055b296b11186cfda16066e13d1",
+    "executable": "encodo_app_shell.exe",
+    "minVersion": "10.0",
+    "scope": "per-user",
+    "installDir": "%LOCALAPPDATA%\\Programs\\ENCODO_WINDOW",
+    "releaseTag": "ENCODO_WINDOW-v0.4.3",
+    "download": "https://github.com/oneagistech/distribution/releases/download/ENCODO_WINDOW-v0.4.3/ENCODO_WINDOW-Setup-v0.4.3-windows-x64.exe",
+    "sha256File": "https://github.com/oneagistech/distribution/releases/download/ENCODO_WINDOW-v0.4.3/ENCODO_WINDOW-Setup-v0.4.3-windows-x64.exe.sha256"
+  },
+  "install": "Run ENCODO_WINDOW-Setup-v0.4.3-windows-x64.exe (per-user install, no admin required)",
+  "uninstall": "Windows Settings > Apps > ENCODO > Uninstall"
+}
