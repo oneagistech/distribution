@@ -7,7 +7,7 @@ Latest: **v0.4.3** (installer)
 
 | Version | Built | Bytes | SHA-256 |
 |---|---|---|---|
-| [0.4.3](v0.4.3/README.md) (installer) | 2026-12-30 | 13614388 | `04fbf2c739ab...` |
+| [0.4.3](v0.4.3/README.md) (installer) | 2026-12-30 | 13569258 | `ccb9baca7e1c...` |
 | [0.3.9](v0.3.9/README.md) (installer) | 2026-12-26 | 13453834 | `6e106462c82c...` |
 | [0.3.6](v0.3.6/README.md) (installer) | 2026-12-26 | 13373521 | `da0e411811d5...` |
 | [0.3.5](v0.3.5/README.md) (installer) | 2026-12-26 | 13329659 | `87be8396afce...` |

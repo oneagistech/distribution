@@ -74,6 +74,6 @@ Tests and build
   engine + Mock / none scanner; no real reader hardware required).
 - Built with Flutter release mode and Inno Setup 6.
 
-Package: ENCODO_WINDOW-Setup-v0.4.3-windows-x64.exe (13614388 bytes)
-SHA-256: 04fbf2c739ab6e08af62d78a0e09c2929056e055b296b11186cfda16066e13d1
+Package: ENCODO_WINDOW-Setup-v0.4.3-windows-x64.exe (13569258 bytes)
+SHA-256: ccb9baca7e1cdbfbb29fbbe5c7bc681d7e593d82f7998f73b7c4f5f2b3da136e
 Run the installer; no administrator rights required.

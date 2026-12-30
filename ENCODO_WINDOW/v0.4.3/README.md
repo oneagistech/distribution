@@ -4,10 +4,10 @@ ENCODO RFID Encode Platform for Windows x64 - installer package.
 
 - Version: **0.4.3**
 - Source commit: `6b6c1465f7255e38cd6f2e0f874df423aac46750`
-- Built: 2026-12-30T08:12:31Z
+- Built: 2026-12-30T08:19:04Z
 - Installer: [ENCODO_WINDOW-Setup-v0.4.3-windows-x64.exe](https://github.com/oneagistech/distribution/releases/download/ENCODO_WINDOW-v0.4.3/ENCODO_WINDOW-Setup-v0.4.3-windows-x64.exe)
-- SHA-256: `04fbf2c739ab6e08af62d78a0e09c2929056e055b296b11186cfda16066e13d1`
-- Size: 13614388 bytes (~13.0 MB)
+- SHA-256: `ccb9baca7e1cdbfbb29fbbe5c7bc681d7e593d82f7998f73b7c4f5f2b3da136e`
+- Size: 13569258 bytes (~12.9 MB)
 
 ## Install
 
